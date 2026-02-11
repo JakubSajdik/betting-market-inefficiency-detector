@@ -1,0 +1,961 @@
+{
+  "base_url": "https://sport.synottip.sk/",
+  "candidate_urls": [
+    {
+      "url": "https://consent.cookiebot.com/uc.js",
+      "kind": "script_src",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/bundles/basic-scripts_v3?v=VaFJ8HhY3ftykWki1g5azSUAXh3x4WRMCpN78_u2d_s1",
+      "kind": "script_src",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/bundles/bundle-scripts-w?v=zGoK_MdVaSD7hLC3U4LBlXLj3ShpRRN-upd19xKxyQk1",
+      "kind": "script_src",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/SharedJs.ashx",
+      "kind": "script_src",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/Content/sharedComponents/headerFooter/scripts/layout.js?t=2601261107 ",
+      "kind": "script_src",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/Content/SharedComponents/WebParts__Synottip/WebIcons/manifest.json",
+      "kind": "link_href",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/Content/SharedComponents/WebParts__Synottip/WebIcons/apple-touch-icon.png",
+      "kind": "link_href",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/Content/SharedComponents/WebParts__Synottip/WebIcons/favicon-32x32.png",
+      "kind": "link_href",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/Content/SharedComponents/WebParts__Synottip/WebIcons/favicon-16x16.png",
+      "kind": "link_href",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/Content/SharedComponents/WebParts__Synottip/WebIcons/favicon.ico",
+      "kind": "link_href",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/Content/SharedComponents/WebParts__Synottip/WebIcons/safari-pinned-tab.svg",
+      "kind": "link_href",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/bundles/css_v3?v=L7wDbYBqnjeTXV2C3wOeR1QMMtbxKfB2aJoVI9ss6Og1",
+      "kind": "link_href",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/bundles/bundle-w?v=7Jh4rkykmGtgZFrug-z-VZX4MBCMWiN6r129SoL4aq01",
+      "kind": "link_href",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/reactw/js/vendors.min.js?t=2601261107",
+      "kind": "link_href",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/reactw/js/app.min.js?t=2601261107",
+      "kind": "link_href",
+      "note": ""
+    },
+    {
+      "url": "https://consent.cookiebot.com/uc.js",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/SharedJs.ashx",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.googletagmanager.com/ns.html?id=GTM-NTDL6MD",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/spolupraca",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/o-spolocnosti",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/kontakty",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/poslanie-hesla",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://casino.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://casino.synottip.sk/document/?code=GamePlanKAS",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://casino.synottip.sk?action=category-LiveDealer",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://casino.synottip.sk/document/?code=GamePlanKAS",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/herny-plan",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/pomoc",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://s5.sir.sportradar.com/synottip/sk/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/pobocky",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/live",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/herny-plan",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/pomoc",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/pobocky",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://poker.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://poker.synottip.sk/Info.aspx?infoid=GamePlanPoker",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://poker.synottip.sk/Info.aspx?infoid=PomocPoker",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://poker.synottip.sk/FastCashGames",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://poker.synottip.sk/Tables.aspx?Filter_ForFun=false",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://poker.synottip.sk/Tournaments.aspx",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://poker.synottip.sk/Tables.aspx?Filter_ForFun=true",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://ezreby.synottip.sk/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://ezreby.synottip.sk/document/?code=GamePlanZreby",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://virtuals.synottip.sk/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/herny-plan",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/pobocky",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottipclub.sk/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/promoakcie",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/vernostny-program",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.facebook.com/SYNOTtipsk-106390524244916",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.instagram.com/synottip_slovensko",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCCc6d5Sf7zipiursKkzuoyg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.facebook.com/SYNOTtipsk-106390524244916",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.instagram.com/synottip_slovensko",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCCc6d5Sf7zipiursKkzuoyg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "http://www.w3.org/2000/svg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/registracia",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/poslanie-hesla",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://m.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/ucet/prihlasenie",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vernost",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://sport2.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://services.synottip.sk/api/tickets/virtual",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.urhh.sk/web/guest/ziadost_spristupnenie_udajov",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://olup-prednahora.sk/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/live/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://poker.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://virtuals.synottip.sk/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://casino.synottip.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://affiliate.synottip.sk/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/vernostny-program",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/promoakcie",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/ContentManagementData/zodpovedne_hranie.pdf",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/herny-plan",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/spolupraca",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/kontakty",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/ContentManagementData/OchranaOsobnichUdajuSynottipSk.pdf",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.synottip.sk/pobocky",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.facebook.com/SYNOTtipsk-106390524244916",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.instagram.com/synottip_slovensko/",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCCc6d5Sf7zipiursKkzuoyg",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://moj.synottip.sk/profil/vklad",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.urhh.sk",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://webchat.synottip.sk/synot/wssk/scripts/webchat.js",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://connect.facebook.net/en_US/fbevents.js",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://www.facebook.com/tr?id=343769676571700&ev=PageView&noscript=1",
+      "kind": "inline_url",
+      "note": ""
+    },
+    {
+      "url": "https://sport.synottip.sk/Content/SharedComponents/WebParts__Synottip/WebIcons/browserconfig.xml",
+      "kind": "api_path",
+      "note": ""
+    }
+  ],
+  "js_scans": {
+    "https://consent.cookiebot.com/uc.js": {
+      "urls": [
+        "https://consent.cookiebot.com/",
+        "https://img.sct.eu1.usercentrics.eu/1.gif?dgi=",
+        "https://imgsct.cookiebot.com/1.gif?dgi=",
+        "https://www.cookiebot.com/en/help/",
+        "https://consentcdn.cookiebot.eu",
+        "https://consentcdn.cookiebot.com",
+        "https://support.cookiebot.com/hc/en-us/articles/4406571299346"
+      ],
+      "paths": [],
+      "has_graphql": [],
+      "wss": []
+    },
+    "https://sport.synottip.sk/Content/sharedComponents/headerFooter/scripts/layout.js?t=2601261107 ": {
+      "urls": [],
+      "paths": [],
+      "has_graphql": [],
+      "wss": []
+    },
+    "https://sport.synottip.sk/reactw/js/vendors.min.js?t=2601261107": {
+      "urls": [
+        "http://jedwatson.github.io/classnames",
+        "https://fb.me/react-async-component-lifecycle-hooks",
+        "http://www.apache.org/licenses/LICENSE-2.0",
+        "https://fb.me/react-animation-transition-group-timeout",
+        "http://momentjs.com/guides/#/warnings/define-locale/",
+        "http://momentjs.com/guides/#/warnings/js-date/",
+        "http://momentjs.com/guides/#/warnings/min-max/",
+        "http://momentjs.com/guides/#/warnings/add-inverted-param/",
+        "http://momentjs.com/guides/#/warnings/zone/",
+        "http://momentjs.com/guides/#/warnings/dst-shifted/",
+        "http://adamwdraper.github.com/Numeral-js/",
+        "http://fb.me/use-check-prop-types",
+        "https://github.com/rodneyrehm/viewport-units-buggyfill/",
+        "http://rodneyrehm.de/en/",
+        "http://www.useragentman.com/",
+        "http://signalr.net/",
+        "https://fb.me/react-polyfills",
+        "https://reactjs.org/docs/error-decoder.html?invariant=",
+        "http://www.w3.org/1999/xlink",
+        "http://www.w3.org/XML/1998/namespace",
+        "http://www.w3.org/1999/xhtml",
+        "http://www.w3.org/1998/Math/MathML",
+        "http://www.w3.org/2000/svg"
+      ],
+      "paths": [],
+      "has_graphql": [],
+      "wss": []
+    },
+    "https://sport.synottip.sk/reactw/js/app.min.js?t=2601261107": {
+      "urls": [
+        "https://github.com/felixexter/scrollbarWidth",
+        "https://github.com/dcodeIO/long.js",
+        "https://s5.sir.sportradar.com/synottip/${Object(h.g)()}/match/${e.id}`;if(e.type===K.d.BRStage)return`https://s5.sir.sportradar.com/synottip/${Object(h.g)()}/stage/${e.id}`;throw",
+        "https://s5.sir.sportradar.com/synottip/${Object(h.g)()}/`};class",
+        "https://avplayer-cdn.sportradar.com/dist/latest/avvpl-player.js",
+        "https://avplayer-cdn.sportradar.com/dist/latest/styles.css",
+        "https://widgets.sir.sportradar.com/${e.matchTrackerKey}/widgetloader`",
+        "https://tst-sport-synottip-sk.easit.cz",
+        "http://sport.synottip.ebet.localhost/content/v3/sounds",
+        "http://localhost:64703/api/tickets/virtual",
+        "https://play.google.com/store/apps/details?id=sk.tiposplay.production",
+        "https://apps.apple.com/sk/app/tipos/id6446995582?l=sk",
+        "https://github.com/Eonasdan/bootstrap-datetimepicker/blob/master/LICENSE",
+        "https://feross.org>"
+      ],
+      "paths": [
+        "/api/SportsBettingService",
+        "/api/tickets/virtual"
+      ],
+      "has_graphql": [],
+      "wss": []
+    },
+    "https://www.googletagmanager.com/gtm.js?id=": {
+      "error": "HTTPError('400 Client Error: Bad Request for url: https://www.googletagmanager.com/gtm.js?id=')"
+    },
+    "https://webchat.synottip.sk/synot/wssk/scripts/webchat.js": {
+      "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='webchat.synottip.sk', port=443): Max retries exceeded with url: /synot/wssk/scripts/webchat.js (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)')))\"))"
+    },
+    "https://connect.facebook.net/en_US/fbevents.js": {
+      "urls": [
+        "http://developers.facebook.com/policy/].",
+        "https://connect.facebook.net/",
+        "https://gw.conversionsapigateway.com",
+        "https://developers.facebook.com/docs/ads-for-websites/pixel-events/#events",
+        "https://developers.facebook.com/docs/meta-pixel/reference/",
+        "https://www.facebook.com/tr/",
+        "https://www.instagram.com/tr/",
+        "https://www.facebook.com/privacy_sandbox/pixel/register/trigger/",
+        "https://www.facebook.com/privacy_sandbox/topics/registration/",
+        "https://github.com/zloirock/core-js/blob/v3.32.2/LICENSE",
+        "https://github.com/zloirock/core-js",
+        "http://schema.org/",
+        "http://schema.org",
+        "https://wa.me/",
+        "https://schema.org/product",
+        "http://schema.org/product",
+        "https://schema.org/offer",
+        "http://schema.org/offer",
+        "https://schema.org/aggregateoffer",
+        "http://schema.org/aggregateoffer",
+        "https://schema.org/aggregaterating",
+        "http://schema.org/aggregaterating",
+        "https://schema.org/brand",
+        "http://schema.org/brand",
+        "https://schema.org/",
+        "https://connect.facebook.net/log/fbevents_telemetry/",
+        "https://www.facebook.com/tr"
+      ],
+      "paths": [],
+      "has_graphql": [],
+      "wss": []
+    }
+  },
+  "app_bundle_url": "https://sport.synottip.sk/reactw/js/app.min.js?t=2601261107",
+  "app_bundle_len": 1162815,
+  "sportsbettingservice_methods": [
+    "AddFavoriteOffer",
+    "CouponDetailLegacy",
+    "DeleteFavoriteOffer",
+    "GetCouponLine",
+    "GetDaysWithActiveEvents",
+    "GetFavoriteOffers",
+    "GetLIPEvtsDsk",
+    "GetLiveCalendar",
+    "GetLiveEventsStatus",
+    "GetLiveEventsWL",
+    "GetLiveSearch",
+    "GetLiveUpcomingEvents",
+    "GetMarketingAction",
+    "GetMobileStandardEvents",
+    "GetPublicTicketDetail",
+    "GetTicketByNumberDetail",
+    "GetTicketDetail",
+    "GetTicketDetailSystemCombinations",
+    "GetTicketDetailSystemCombinationsByPublicId",
+    "GetTicketList",
+    "GetVideoUrls",
+    "GetWebFavoriteEvents",
+    "GetWebHomeData",
+    "GetWebInfo",
+    "GetWebLiveHomeData",
+    "GetWebStandardCategories",
+    "GetWebStandardCbEventExt",
+    "GetWebStandardEventExt",
+    "GetWebStandardEvents",
+    "GetWebTopBets",
+    "GetWeekHit",
+    "LinksData",
+    "LiveReportProblem",
+    "MobileSearch",
+    "ReuseAliveSelections",
+    "ReusePublicAliveSelections",
+    "TicketCancel",
+    "TicketCashOutSubmit",
+    "TicketOneTapBetStart",
+    "TicketPay",
+    "TicketPrepare",
+    "TicketValidate",
+    "getServerTime",
+    "signalr",
+    "webservices"
+  ],
+  "sportsbettingservice_method_vars": [
+    "a",
+    "e",
+    "i",
+    "n",
+    "o",
+    "t"
+  ],
+  "sportsbettingservice_call_snippets": {
+    "AddFavoriteOffer": [
+      ">{l(e,a)&&n(e.data)}).catch(e=>{o.processError(e,a)})}),addFavoriteOfferAsync:(t,n)=>new Promise((a,s)=>{kt.a.post(`${i}/AddFavoriteOffer`,{LanguageID:c,Token:e.token,OfferId:t,EventOrCategoryId:t,Type:n},r).then(e=>{l(e,s)&&a(e.data)}).catch(e=>{o.processError(e,s)})}),deleteFavoriteOfferAsync:(t,n)=>new Promise((a,s)=>{kt.a.post(`${i}/DeleteFavoriteOffer`,{LanguageID:c,Token:e.token,OfferId:t,EventOrCategoryId:t,Type:n},r).then(e=>{l(e,s)&&a(e.data)}).catch(e=>{o.processError(e,s)})}),getFavoriteOffersAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetFavoriteOffers`,{LanguageID:c,Token:e.token,IncludeLive:!!t||void 0},r).then(e=>{l(e,a)&&n(y.FavoriteOffers.decode(u(e.data.ReturnValue)))}).catch(e=>{o.processErr"
+    ],
+    "CouponDetailLegacy": [
+      "blicId);else{if(!e.ticketNumber)throw new Error(\"Unexpected params\");r=\"Number=\"+encodeURI(e.ticketNumber)}l.a.get(`${t}/CouponDetailLegacy.aspx?${r}`,Object.assign(Object.assign({},i),{withCredentials:!0})).then(e=>{if(e.data&&e.data.length>20){let t=e.data.toLowerCase();if(t.indexOf(\"<script\")>=0)return void k(new Error(\"Content problem, posible XSS\"),a);if(t.indexOf(\"<body\")>=0)return void k(new Error(\"Content problem, unexpected body start\"),a);n(e.data)}else n(null)}).catch(e=>{k(e,a)})})},getTicketSystemCombinationsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketDetailSystemCombinations`,{LanguageID:s,Token:e.token,Bet:{ID:t.id}},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.Ti"
+    ],
+    "DeleteFavoriteOffer": [
+      "(e,s)&&a(e.data)}).catch(e=>{o.processError(e,s)})}),deleteFavoriteOfferAsync:(t,n)=>new Promise((a,s)=>{kt.a.post(`${i}/DeleteFavoriteOffer`,{LanguageID:c,Token:e.token,OfferId:t,EventOrCategoryId:t,Type:n},r).then(e=>{l(e,s)&&a(e.data)}).catch(e=>{o.processError(e,s)})}),getFavoriteOffersAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetFavoriteOffers`,{LanguageID:c,Token:e.token,IncludeLive:!!t||void 0},r).then(e=>{l(e,a)&&n(y.FavoriteOffers.decode(u(e.data.ReturnValue)))}).catch(e=>{o.processError(e,a)})}),getDaysWithActiveEvents:()=>new Promise((t,n)=>{kt.a.post(`${i}/GetDaysWithActiveEvents`,{LanguageID:c,Token:e.token},r).then(e=>{l(e,n)&&t(e.data.ReturnValue)}).catch(e=>{o.processError(e,n)})})})})(e,t,n,"
+    ],
+    "GetCouponLine": [
+      "l(e)||r(e)})})},createBuffer:O,isEncodedNull:w,getOtherTipsAsync:function(t,n){return new Promise((a,r)=>{l.a.post(`${o}/GetCouponLine`,{LanguageID:s,Token:e.token,EventId:t,LineNumber:n},i).then(e=>{T(e,r)&&e.data.Result===d.a.Success&&a(c.GetCouponLineOperationResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,r)})})},reportProblemToServer:function(t,n,a){try{let c=(new Date).getTime(),u=r.Error+\"#\"+n.length,d=v.get(u);(void 0===d||c-a>d)&&(l.a.post(`${o}/LiveReportProblem`,{LanguageID:s,Token:e.token,Type:t,Message:n},i),v.set(u,c))}catch(e){console.log(\"Error sending error to server: \"+e.message)}},reportInfoToServer:function(t,n){try{l.a.post(`${o}/LiveReportProblem`,{LanguageID:s,Token:e.token,Type:t"
+    ],
+    "GetDaysWithActiveEvents": [
+      ".data.ReturnValue)))}).catch(e=>{o.processError(e,a)})}),getDaysWithActiveEvents:()=>new Promise((t,n)=>{kt.a.post(`${i}/GetDaysWithActiveEvents`,{LanguageID:c,Token:e.token},r).then(e=>{l(e,n)&&t(e.data.ReturnValue)}).catch(e=>{o.processError(e,n)})})})})(e,t,n,a,Object(f.m)(r,e.settings.isDebug)))}!function(e){e[e.Info=0]=\"Info\",e[e.Warning=5]=\"Warning\",e[e.Error=10]=\"Error\"}(vt||(vt={})),function(e){e[e.OtherErrors=3e5]=\"OtherErrors\"}(St||(St={}));var It=n(76),Ct=n(51),Et=n(96),Nt=n(88),Pt=n(90),Dt=n(89),Bt=n(25),_t=n(93),xt=n(75),jt=n(86),At=n(87),Lt=n(85),Ft=n(83),Rt=n(58),Mt=n(55);const Gt=u.d.model({id:u.d.number,graphicsPresentationId:u.d.maybeNull(u.d.number),categoryPathName:u.d.maybeNull(u.d.string),"
+    ],
+    "GetFavoriteOffers": [
+      "(e=>{l(e,s)&&a(e.data)}).catch(e=>{o.processError(e,s)})}),getFavoriteOffersAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetFavoriteOffers`,{LanguageID:c,Token:e.token,IncludeLive:!!t||void 0},r).then(e=>{l(e,a)&&n(y.FavoriteOffers.decode(u(e.data.ReturnValue)))}).catch(e=>{o.processError(e,a)})}),getDaysWithActiveEvents:()=>new Promise((t,n)=>{kt.a.post(`${i}/GetDaysWithActiveEvents`,{LanguageID:c,Token:e.token},r).then(e=>{l(e,n)&&t(e.data.ReturnValue)}).catch(e=>{o.processError(e,n)})})})})(e,t,n,a,Object(f.m)(r,e.settings.isDebug)))}!function(e){e[e.Info=0]=\"Info\",e[e.Warning=5]=\"Warning\",e[e.Error=10]=\"Error\"}(vt||(vt={})),function(e){e[e.OtherErrors=3e5]=\"OtherErrors\"}(St||(St={}));var It=n(76),Ct=n(51),E"
+    ],
+    "GetLIPEvtsDsk": [
+      "(e=>{s(e,a)&&n(e.data)}).catch(e=>{l(e,a)})}),GetLiveEventsInPrematchDesktopAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetLIPEvtsDsk`,{ActualEvents:!0,LanguageID:c,Token:e.token,UseLongPolling:!0,TimeStamp:t},r).then(e=>{s(e,a)&&n(e.data)}).catch(e=>{l(e,a)})}),getCalendarAsync:(t,n)=>new Promise((a,u)=>{kt.a.post(`${i}/GetLiveCalendar`,{LanguageID:c,Token:e.token,UseLongPolling:!1,TimeStamp:n,Day:o.dateToString(t)},r).then(e=>{if(s(e,u))if(e.data.Result===z.a.NoChange)a(null);else{let t=o.isEncodedNull(e.data.ReturnValue)?null:y.CalendarEventsWithTs.decode(o.createBuffer(e.data.ReturnValue));a(t)}}).catch(e=>{l(e,u)})}),getSearchAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/MobileSearch`,{LanguageID:c,Token:e"
+    ],
+    "GetLiveCalendar": [
+      "tamp:t},r).then(e=>{s(e,a)&&n(e.data)}).catch(e=>{l(e,a)})}),getCalendarAsync:(t,n)=>new Promise((a,u)=>{kt.a.post(`${i}/GetLiveCalendar`,{LanguageID:c,Token:e.token,UseLongPolling:!1,TimeStamp:n,Day:o.dateToString(t)},r).then(e=>{if(s(e,u))if(e.data.Result===z.a.NoChange)a(null);else{let t=o.isEncodedNull(e.data.ReturnValue)?null:y.CalendarEventsWithTs.decode(o.createBuffer(e.data.ReturnValue));a(t)}}).catch(e=>{l(e,u)})}),getSearchAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/MobileSearch`,{LanguageID:c,Token:e.token,SearchTerm:t},r).then(e=>{s(e,a)&&e.data.Result===z.a.Success&&n(y.MobileSearchResponse.decode(o.createBuffer(e.data.ReturnValue)))}).catch(e=>{l(e,a)})}),getLiveSearchAsync:t=>new Promise((n,a)=>"
+    ],
+    "GetLiveEventsStatus": [
+      ".ReturnValue)))}).catch(e=>{k(e,a)})})},getLiveEventsStatusAsync:function(t,n){return new Promise((a,r)=>{l.a.post(`${o}/GetLiveEventsStatus`,{LanguageID:s,Token:e.token,UseLongPolling:!0,Ids:t,TimeStamp:n},i).then(e=>{T(e,r)&&a(e.data)}).catch(e=>{k(e,r)})})}}}function k(e){return e instanceof f&&e.result===d.a.SessionExpired}function O(e){return e instanceof g}function w(e){return e instanceof h||e instanceof f}},,,,,,function(e,t,n){\"use strict\";n.d(t,\"b\",function(){return l}),n.d(t,\"a\",function(){return c}),n.d(t,\"c\",function(){return u});var a=n(16),r=n.n(a),i=n(180),o=n.n(i);const s=r.a.CancelToken;function l(e){return{open:()=>{let t=s.source();return{api:e(t.token),isOpen:()=>null!==t,cancel:e=>{t.cance"
+    ],
+    "GetLiveEventsWL": [
+      "rocessError,c=e.settings.language.id;return Object.assign(o,{getLiveEventsWLAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetLiveEventsWL`,{ActualEvents:!0,LanguageID:c,Token:e.token,UseLongPolling:!0,TimeStamp:t},r).then(e=>{s(e,a)&&n(e.data)}).catch(e=>{l(e,a)})}),GetLiveEventsInPrematchDesktopAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetLIPEvtsDsk`,{ActualEvents:!0,LanguageID:c,Token:e.token,UseLongPolling:!0,TimeStamp:t},r).then(e=>{s(e,a)&&n(e.data)}).catch(e=>{l(e,a)})}),getCalendarAsync:(t,n)=>new Promise((a,u)=>{kt.a.post(`${i}/GetLiveCalendar`,{LanguageID:c,Token:e.token,UseLongPolling:!1,TimeStamp:n,Day:o.dateToString(t)},r).then(e=>{if(s(e,u))if(e.data.Result===z.a.NoChange)a(null);else{let t=o.isE"
+    ],
+    "GetLiveSearch": [
+      "de(o.createBuffer(e.data.ReturnValue)))}).catch(e=>{l(e,a)})}),getLiveSearchAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetLiveSearch`,{LanguageID:c,Token:e.token,Text:t},r).then(e=>{s(e,a)&&e.data.Result===z.a.Success&&n(y.CalendarEvents.decode(o.createBuffer(e.data.ReturnValue)))}).catch(e=>{l(e,a)})}),getWebLiveHomeDataAsync:()=>new Promise((t,n)=>{kt.a.post(`${i}/GetWebLiveHomeData`,{LanguageID:c,Token:e.token},r).then(e=>{s(e,n)&&t(y.WebLiveHomeData.decode(o.createBuffer(e.data.ReturnValue)))}).catch(e=>{o.processError(e,n)})})})})(e,t,n,a,Object(f.m)(r,e.settings.isDebug)))}var vs=n(57);const Ss=\"CZ-I\",Ts=17,ks=-(new Date).getTimezoneOffset();let Os=!1;const ws=\"/WebServices/Api\";function Is(){const e=Os"
+    ],
+    "GetLiveUpcomingEvents": [
+      ".decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getUpcomingLiveEventsAsync:t=>new Promise((n,a)=>{l.a.post(`${o}/GetLiveUpcomingEvents`,{LanguageID:s,Token:e.token,UseLongPolling:!0,TimeStamp:t},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.CalendarEventsWithTs.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})}),ticketOneTapBetStartAsync:t=>new Promise((n,a)=>{l.a.post(`${o}/TicketOneTapBetStart`,{LanguageID:s,Token:e.token,ProposedStake:t},i).then(e=>{if(T(e,a)&&e.data.Result===d.a.Success){const t=c.TicketOneTapBetStartResponse.decode(O(e.data.ReturnValue));n(t)}}).catch(e=>{k(e,a)})}),ticketCancelAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/TicketCancel`,{LanguageID:s,Token:e."
+    ],
+    "GetMarketingAction": [
+      "ror sending error to server: \"+e.message)}},getMarketingActionAsync:function(){return new Promise((t,n)=>{l.a.post(`${o}/GetMarketingAction`,{LanguageID:s,Token:e.token},i).then(e=>{T(e,n)&&t(e.data.ReturnValue)}).catch(e=>{k(e,n)})})},getVideoUrlsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetVideoUrls`,{LanguageID:s,Token:e.token,StreamId:t.streamId},i).then(e=>{T(e,a)&&n(e.data)}).catch(e=>{k(e,a)})})},ticketValidateAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/TicketValidate`,{LanguageID:s,Token:e.token,Ticket:t.Ticket,AccountTypeId:t.AccountTypeId,FreeTicketId:t.FreeTicketId,DoNotReportDifferentRate:t.DoNotReportDifferentRate,EventIdsForCbForbidCombs:t.EventIdsForCbForbidCombs"
+    ],
+    "GetMobileStandardEvents": [
+      "Value));n(t)}}).catch(e=>{k(e,a)})})},getMobileStandardEventsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetMobileStandardEvents`,{LanguageID:s,Token:e.token,CategoryID:Object(p.j)(t.categoryId),From:t.from&&b(t.from),To:t.to&&b(t.to),IncludeVMT:t.includeVMT,IncludeOriginalCategoriesForVirtualCategories:t.includeLiveCategories},i).then(e=>{if(T(e,a)){const t=c.GetMobileStandardEventsResponse.decode(O(e.data.ReturnValue));n(t)}}).catch(e=>{k(e,a)})})},getFavoriteEventsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetWebFavoriteEvents`,{LanguageID:s,Token:e.token,CategoryID:Object(p.j)(t.categoryId),GameIds:t.gameIds,From:t.from&&b(t.from),To:t.from&&b(t.to),RateFrom:t.rateFrom,RateT"
+    ],
+    "GetPublicTicketDetail": [
+      "ata.ReturnValue)))}).catch(e=>{k(e,a)})})},publicTicketDetailAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetPublicTicketDetail`,{LanguageID:s,Token:e.token,PublicId:t.publicId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(w(e.data.ReturnValue)?null:c.TicketDetailResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},ticketByNumberDetailAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketByNumberDetail`,{LanguageID:s,Token:e.token,TicketNumber:t.ticketNumber},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(w(e.data.ReturnValue)?null:c.TicketDetailResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},legacyTicketDetailAsync:function(e,t){return new Prom"
+    ],
+    "GetTicketByNumberDetail": [
+      "a.ReturnValue)))}).catch(e=>{k(e,a)})})},ticketByNumberDetailAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketByNumberDetail`,{LanguageID:s,Token:e.token,TicketNumber:t.ticketNumber},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(w(e.data.ReturnValue)?null:c.TicketDetailResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},legacyTicketDetailAsync:function(e,t){return new Promise((n,a)=>{let r;if(e.ticketId)r=\"BetID=\"+encodeURI(e.ticketId);else if(e.publicId)r=\"Identifier=\"+encodeURI(e.publicId);else{if(!e.ticketNumber)throw new Error(\"Unexpected params\");r=\"Number=\"+encodeURI(e.ticketNumber)}l.a.get(`${t}/CouponDetailLegacy.aspx?${r}`,Object.assign(Object.assign({},i),{withCred"
+    ],
+    "GetTicketDetail": [
+      "(e.data.ReturnValue)))}).catch(e=>{k(e,r)})})})},ticketDetailAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketDetail`,{LanguageID:s,Token:e.token,Bet:{ID:t.ticketId},WithEventStatus:t.withEventStatus},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(w(e.data.ReturnValue)?null:c.TicketDetailResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},publicTicketDetailAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetPublicTicketDetail`,{LanguageID:s,Token:e.token,PublicId:t.publicId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(w(e.data.ReturnValue)?null:c.TicketDetailResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},ticketByNumberDetailAsync:function(t)",
+      "e n(null)}).catch(e=>{k(e,a)})})},getTicketSystemCombinationsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketDetailSystemCombinations`,{LanguageID:s,Token:e.token,Bet:{ID:t.id}},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketSystemsAndCombinations.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getTicketSystemCombinationsByPublicIdAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketDetailSystemCombinationsByPublicId`,{LanguageID:s,Token:e.token,PublicId:t.publicId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketSystemsAndCombinations.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getTicketListAsync:t=>new Promise((n,a)=>{l.a.post(`${o}",
+      ").catch(e=>{k(e,a)})})},getTicketSystemCombinationsByPublicIdAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketDetailSystemCombinationsByPublicId`,{LanguageID:s,Token:e.token,PublicId:t.publicId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketSystemsAndCombinations.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getTicketListAsync:t=>new Promise((n,a)=>{l.a.post(`${o}/GetTicketList`,{LanguageID:s,Token:e.token,RowsOfPage:t.rowsOfPage,IndexOfPage:t.indexOfPage,TimeFilter:t.timeFilter,TicketState:t.ticketState,EvalState:t.evalState,OfferType:t.offerType},i).then(e=>{T(e,a)&&n(c.TicketListResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})}),ticketCashOutSubmitAsync:t"
+    ],
+    "GetTicketDetailSystemCombinations": [
+      "e n(null)}).catch(e=>{k(e,a)})})},getTicketSystemCombinationsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketDetailSystemCombinations`,{LanguageID:s,Token:e.token,Bet:{ID:t.id}},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketSystemsAndCombinations.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getTicketSystemCombinationsByPublicIdAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketDetailSystemCombinationsByPublicId`,{LanguageID:s,Token:e.token,PublicId:t.publicId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketSystemsAndCombinations.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getTicketListAsync:t=>new Promise((n,a)=>{l.a.post(`${o}",
+      ").catch(e=>{k(e,a)})})},getTicketSystemCombinationsByPublicIdAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketDetailSystemCombinationsByPublicId`,{LanguageID:s,Token:e.token,PublicId:t.publicId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketSystemsAndCombinations.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getTicketListAsync:t=>new Promise((n,a)=>{l.a.post(`${o}/GetTicketList`,{LanguageID:s,Token:e.token,RowsOfPage:t.rowsOfPage,IndexOfPage:t.indexOfPage,TimeFilter:t.timeFilter,TicketState:t.ticketState,EvalState:t.evalState,OfferType:t.offerType},i).then(e=>{T(e,a)&&n(c.TicketListResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})}),ticketCashOutSubmitAsync:t"
+    ],
+    "GetTicketDetailSystemCombinationsByPublicId": [
+      ").catch(e=>{k(e,a)})})},getTicketSystemCombinationsByPublicIdAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketDetailSystemCombinationsByPublicId`,{LanguageID:s,Token:e.token,PublicId:t.publicId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketSystemsAndCombinations.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getTicketListAsync:t=>new Promise((n,a)=>{l.a.post(`${o}/GetTicketList`,{LanguageID:s,Token:e.token,RowsOfPage:t.rowsOfPage,IndexOfPage:t.indexOfPage,TimeFilter:t.timeFilter,TicketState:t.ticketState,EvalState:t.evalState,OfferType:t.offerType},i).then(e=>{T(e,a)&&n(c.TicketListResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})}),ticketCashOutSubmitAsync:t"
+    ],
+    "GetTicketList": [
+      "inations.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getTicketListAsync:t=>new Promise((n,a)=>{l.a.post(`${o}/GetTicketList`,{LanguageID:s,Token:e.token,RowsOfPage:t.rowsOfPage,IndexOfPage:t.indexOfPage,TimeFilter:t.timeFilter,TicketState:t.ticketState,EvalState:t.evalState,OfferType:t.offerType},i).then(e=>{T(e,a)&&n(c.TicketListResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})}),ticketCashOutSubmitAsync:t=>{const n=Object.assign({},i);return n.timeout=12e4,new Promise((a,r)=>{l.a.post(`${o}/TicketCashOutSubmit`,{LanguageID:s,Token:e.token,TicketId:t.ticketId,RateAcceptChangePercentage:t.rateAcceptChangePercentage,Cashout:t.cashout,CashoutAcceptedChangeType:t.cashoutAcceptedChangeType},n)"
+    ],
+    "GetVideoUrls": [
+      ")&&t(e.data.ReturnValue)}).catch(e=>{k(e,n)})})},getVideoUrlsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetVideoUrls`,{LanguageID:s,Token:e.token,StreamId:t.streamId},i).then(e=>{T(e,a)&&n(e.data)}).catch(e=>{k(e,a)})})},ticketValidateAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/TicketValidate`,{LanguageID:s,Token:e.token,Ticket:t.Ticket,AccountTypeId:t.AccountTypeId,FreeTicketId:t.FreeTicketId,DoNotReportDifferentRate:t.DoNotReportDifferentRate,EventIdsForCbForbidCombs:t.EventIdsForCbForbidCombs,CanAddTechnicalInfoForDebug:!!S||void 0},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},ticketPayAsync:functio"
+    ],
+    "GetWebFavoriteEvents": [
+      "ReturnValue));n(t)}}).catch(e=>{k(e,a)})})},getFavoriteEventsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetWebFavoriteEvents`,{LanguageID:s,Token:e.token,CategoryID:Object(p.j)(t.categoryId),GameIds:t.gameIds,From:t.from&&b(t.from),To:t.from&&b(t.to),RateFrom:t.rateFrom,RateTo:t.rateTo,SearchTerm:t.searchBy,Top:t.top,Skip:t.skip,IncludeLiveCategories:t.includeLiveCategories},i).then(e=>{T(e,a)&&(e.data.Result===d.a.Success?n(c.GetWebStandardEventsResponse.decode(O(e.data.ReturnValue))):n(null))}).catch(e=>{k(e,a)})})},getWebTopBetsAsync:function(t,n,a){return new Promise((r,u)=>{l.a.post(`${o}/GetWebTopBets`,{LanguageID:s,Token:e.token,TopOfferType:t,TypeAddData:n,TimeStamp:a},i).then(e=>{if(T("
+    ],
+    "GetWebHomeData": [
+      "processError(e,a)})}),toDate:t=>e.dateTimeFormater.toDate(t),getWebHomeDataAsync:()=>new Promise((t,n)=>{kt.a.post(`${i}/GetWebHomeData`,{LanguageID:c,Token:e.token},r).then(e=>{l(e,n)&&t(y.WebHomeData.decode(u(e.data.ReturnValue)))}).catch(e=>{o.processError(e,n)})}),getResultsAsync:()=>new Promise((e,t)=>{kt.a.get(\"/ResultsAjax.aspx\",r).then(t=>{e(t.data)}).catch(e=>{o.processError(e,t)})}),getPageInfoAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetWebInfo`,{LanguageID:c,Token:e.token,Page:t},r).then(e=>{l(e,a)&&n(e.data.ReturnValue)}).catch(e=>{o.processError(e,a)})}),getWeekHitAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetWeekHit`,{LanguageID:c,Token:e.token,Type:t},r).then(e=>{l(e,a)&&n(e.data)}).catch(e"
+    ],
+    "GetWebInfo": [
+      ".aspx\",r).then(t=>{e(t.data)}).catch(e=>{o.processError(e,t)})}),getPageInfoAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetWebInfo`,{LanguageID:c,Token:e.token,Page:t},r).then(e=>{l(e,a)&&n(e.data.ReturnValue)}).catch(e=>{o.processError(e,a)})}),getWeekHitAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetWeekHit`,{LanguageID:c,Token:e.token,Type:t},r).then(e=>{l(e,a)&&n(e.data)}).catch(e=>{o.processError(e,a)})}),addFavoriteOfferAsync:(t,n)=>new Promise((a,s)=>{kt.a.post(`${i}/AddFavoriteOffer`,{LanguageID:c,Token:e.token,OfferId:t,EventOrCategoryId:t,Type:n},r).then(e=>{l(e,s)&&a(e.data)}).catch(e=>{o.processError(e,s)})}),deleteFavoriteOfferAsync:(t,n)=>new Promise((a,s)=>{kt.a.post(`${i}/DeleteFavoriteOffer`,"
+    ],
+    "GetWebLiveHomeData": [
+      "reateBuffer(e.data.ReturnValue)))}).catch(e=>{l(e,a)})}),getWebLiveHomeDataAsync:()=>new Promise((t,n)=>{kt.a.post(`${i}/GetWebLiveHomeData`,{LanguageID:c,Token:e.token},r).then(e=>{s(e,n)&&t(y.WebLiveHomeData.decode(o.createBuffer(e.data.ReturnValue)))}).catch(e=>{o.processError(e,n)})})})})(e,t,n,a,Object(f.m)(r,e.settings.isDebug)))}var vs=n(57);const Ss=\"CZ-I\",Ts=17,ks=-(new Date).getTimezoneOffset();let Os=!1;const ws=\"/WebServices/Api\";function Is(){const e=Os?document.getElementById(\"root\"):document.getElementById(\"reactAppRoot\");let t;try{let r,c=(r=Os?function(e,t,n){let a;return{init:e=>{a=e},settingsLoaded:e=>{},sessionTokenExpired:()=>{a.info(\"Session expired\")},sessionTokenOk:()=>{},getSettings:()="
+    ],
+    "GetWebStandardCategories": [
+      "til.base64.decode(e,t,0),t};return Object.assign(o,{getWebStandardCategoriesAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetWebStandardCategories`,{LanguageID:c,Token:e.token,ParentCategoryID:t.parentId,From:t.from&&s(t.from),To:t.to&&s(t.to),TimeStamp:t.timeStamp,IncludeLiveCategories:t.includeLiveCategories},r).then(e=>{if(l(e,a)){if(e.data.Result===z.a.NoChange)return void n(null);n(y.GetWebStandardCategoriesResponse.decode(u(e.data.ReturnValue)))}}).catch(e=>{o.processError(e,a)})}),toDate:t=>e.dateTimeFormater.toDate(t),getWebHomeDataAsync:()=>new Promise((t,n)=>{kt.a.post(`${i}/GetWebHomeData`,{LanguageID:c,Token:e.token},r).then(e=>{l(e,n)&&t(y.WebHomeData.decode(u(e.data.ReturnValue)))}).catch(e=>{o.pro"
+    ],
+    "GetWebStandardCbEventExt": [
+      "rnValue));n(t)}}).catch(e=>{k(e,a)})})},getWebStandardCbEventAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetWebStandardCbEventExt`,{EventID:t.eventId,LanguageID:s,Token:e.token,UseLongPolling:!0,TimeStamp:t.timeStamp},i).then(e=>{if(T(e,a))if(e.data.Result===d.a.NoChange)n(null);else{let t=c.GetWebStandardEventExtResponse.decode(O(e.data.ReturnValue));n(t)}}).catch(e=>{k(e,a)})})},getWebStandardEventsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetWebStandardEvents`,{LanguageID:s,Token:e.token,CategoryID:Object(p.j)(t.categoryId),GameIds:t.gameIds,From:t.from&&b(t.from),To:t.to&&b(t.to),OddsFrom:t.rateFrom,OddsTo:t.rateTo,SearchTerm:t.searchBy,Top:t.top,Skip:t.skip,IncludeLiveCate"
+    ],
+    "GetWebStandardEventExt": [
+      "ata.ReturnValue))}).catch(e=>{k(e,a)})})},getWebStandardEventAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetWebStandardEventExt`,{EventID:t.eventId,LanguageID:s,Token:e.token,UseLongPolling:!0,TimeStamp:t.timeStamp},i).then(e=>{if(T(e,a))if(e.data.Result===d.a.NoChange)n(null);else{let t=c.GetWebStandardEventExtResponse.decode(O(e.data.ReturnValue));n(t)}}).catch(e=>{k(e,a)})})},getWebStandardCbEventAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetWebStandardCbEventExt`,{EventID:t.eventId,LanguageID:s,Token:e.token,UseLongPolling:!0,TimeStamp:t.timeStamp},i).then(e=>{if(T(e,a))if(e.data.Result===d.a.NoChange)n(null);else{let t=c.GetWebStandardEventExtResponse.decode(O(e.data.Return"
+    ],
+    "GetWebStandardEvents": [
+      "urnValue));n(t)}}).catch(e=>{k(e,a)})})},getWebStandardEventsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetWebStandardEvents`,{LanguageID:s,Token:e.token,CategoryID:Object(p.j)(t.categoryId),GameIds:t.gameIds,From:t.from&&b(t.from),To:t.to&&b(t.to),OddsFrom:t.rateFrom,OddsTo:t.rateTo,SearchTerm:t.searchBy,Top:t.top,Skip:t.skip,IncludeLiveCategories:t.includeLiveCategories},i).then(e=>{if(T(e,a)){const t=c.GetWebStandardEventsResponse.decode(O(e.data.ReturnValue));n(t)}}).catch(e=>{k(e,a)})})},getMobileStandardEventsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetMobileStandardEvents`,{LanguageID:s,Token:e.token,CategoryID:Object(p.j)(t.categoryId),From:t.from&&b(t.from),To:t.to&&"
+    ],
+    "GetWebTopBets": [
+      "rnValue))):n(null))}).catch(e=>{k(e,a)})})},getWebTopBetsAsync:function(t,n,a){return new Promise((r,u)=>{l.a.post(`${o}/GetWebTopBets`,{LanguageID:s,Token:e.token,TopOfferType:t,TypeAddData:n,TimeStamp:a},i).then(e=>{if(T(e,u)){if(e.data.Result==d.a.NoChange)return void r({Result:d.a.NoChange,ReturnValue:null});r({Result:d.a.Success,ReturnValue:c.WebTopBetsWithTs.decode(O(e.data.ReturnValue))})}}).catch(e=>{k(e,u)})})},processApiResponse:T,processError:k,toDate:y,dateToString:b,getBetDetailAsync:function(t,n){return new Promise((a,r)=>{l.a.post(`${n}/webservices/api/SportsBettingService.svc/BetDetail`,{LanguageID:s,Token:e.token,Bet:{ID:t}},i).then(e=>{T(e,r)&&a(e.data)}).catch(e=>{k(e,r)})})},getBetDetailPubl"
+    ],
+    "GetWeekHit": [
+      "l(e,a)&&n(e.data.ReturnValue)}).catch(e=>{o.processError(e,a)})}),getWeekHitAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetWeekHit`,{LanguageID:c,Token:e.token,Type:t},r).then(e=>{l(e,a)&&n(e.data)}).catch(e=>{o.processError(e,a)})}),addFavoriteOfferAsync:(t,n)=>new Promise((a,s)=>{kt.a.post(`${i}/AddFavoriteOffer`,{LanguageID:c,Token:e.token,OfferId:t,EventOrCategoryId:t,Type:n},r).then(e=>{l(e,s)&&a(e.data)}).catch(e=>{o.processError(e,s)})}),deleteFavoriteOfferAsync:(t,n)=>new Promise((a,s)=>{kt.a.post(`${i}/DeleteFavoriteOffer`,{LanguageID:c,Token:e.token,OfferId:t,EventOrCategoryId:t,Type:n},r).then(e=>{l(e,s)&&a(e.data)}).catch(e=>{o.processError(e,s)})}),getFavoriteOffersAsync:t=>new Promise((n,a)=>{kt."
+    ],
+    "LinksData": [
+      "var ts=n(105);function ns(e){return Object(z.b)(t=>(function(e,t){return{getLinks:()=>new Promise((n,a)=>{kt.a.get(`${e}/LinksData.ashx`,t).then(e=>{n(function(e){return e.map(e=>({name:e[\"@Name\"],icon:e[\"@Icon\"],category:Object(Fi.b)(e.Category)?e.Category.map(e=>as(e)):[as(e.Category)]}))}(e.data.Links.Sport))}).catch(e=>{kt.a.isCancel(e)||a(e)})})}})(e,Object(f.m)(t,!1)))}function as(e){return{name:e[\"@Name\"],url:e.Url&&(Object(Fi.b)(e.Url)?e.Url.map(e=>e[\"@href\"]):[e.Url[\"@href\"]]),subcategory:e.SubCategory&&(Object(Fi.b)(e.SubCategory)?e.SubCategory.map(e=>as(e)):[as(e.SubCategory)])}}var rs=n(81),is=n(103),os=n(99),ss=n(47),ls=n(42),cs=n(101),us=n(97),ds=n(94),ps=n(100),ms=n(80);class hs{constructor(){thi"
+    ],
+    "LiveReportProblem": [
+      "er:function(t,n,a){try{let c=(new Date).getTime(),u=r.Error+\"#\"+n.length,d=v.get(u);(void 0===d||c-a>d)&&(l.a.post(`${o}/LiveReportProblem`,{LanguageID:s,Token:e.token,Type:t,Message:n},i),v.set(u,c))}catch(e){console.log(\"Error sending error to server: \"+e.message)}},reportInfoToServer:function(t,n){try{l.a.post(`${o}/LiveReportProblem`,{LanguageID:s,Token:e.token,Type:t,Message:n},i)}catch(e){console.log(\"Error sending error to server: \"+e.message)}},getMarketingActionAsync:function(){return new Promise((t,n)=>{l.a.post(`${o}/GetMarketingAction`,{LanguageID:s,Token:e.token},i).then(e=>{T(e,n)&&t(e.data.ReturnValue)}).catch(e=>{k(e,n)})})},getVideoUrlsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}",
+      "}catch(e){console.log(\"Error sending error to server: \"+e.message)}},reportInfoToServer:function(t,n){try{l.a.post(`${o}/LiveReportProblem`,{LanguageID:s,Token:e.token,Type:t,Message:n},i)}catch(e){console.log(\"Error sending error to server: \"+e.message)}},getMarketingActionAsync:function(){return new Promise((t,n)=>{l.a.post(`${o}/GetMarketingAction`,{LanguageID:s,Token:e.token},i).then(e=>{T(e,n)&&t(e.data.ReturnValue)}).catch(e=>{k(e,n)})})},getVideoUrlsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetVideoUrls`,{LanguageID:s,Token:e.token,StreamId:t.streamId},i).then(e=>{T(e,a)&&n(e.data)}).catch(e=>{k(e,a)})})},ticketValidateAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/TicketVa"
+    ],
+    "MobileSearch": [
+      "e(o.createBuffer(e.data.ReturnValue));a(t)}}).catch(e=>{l(e,u)})}),getSearchAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/MobileSearch`,{LanguageID:c,Token:e.token,SearchTerm:t},r).then(e=>{s(e,a)&&e.data.Result===z.a.Success&&n(y.MobileSearchResponse.decode(o.createBuffer(e.data.ReturnValue)))}).catch(e=>{l(e,a)})}),getLiveSearchAsync:t=>new Promise((n,a)=>{kt.a.post(`${i}/GetLiveSearch`,{LanguageID:c,Token:e.token,Text:t},r).then(e=>{s(e,a)&&e.data.Result===z.a.Success&&n(y.CalendarEvents.decode(o.createBuffer(e.data.ReturnValue)))}).catch(e=>{l(e,a)})}),getWebLiveHomeDataAsync:()=>new Promise((t,n)=>{kt.a.post(`${i}/GetWebLiveHomeData`,{LanguageID:c,Token:e.token},r).then(e=>{s(e,n)&&t(y.WebLiveHomeData.decod"
+    ],
+    "ReuseAliveSelections": [
+      "a.ReturnValue)))}).catch(e=>{k(e,a)})})},reuseAliveSelectionsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/ReuseAliveSelections`,{LanguageID:s,Token:e.token,TicketId:t.ticketId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(w(e.data.ReturnValue)?null:c.ReuseAliveSelectionResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},reusePublicAliveSelectionsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/ReusePublicAliveSelections`,{LanguageID:s,Token:e.token,PublicId:t.publicId,WithEventStatus:t.withEventStatus},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(w(e.data.ReturnValue)?null:c.ReuseAliveSelectionResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getLi"
+    ],
+    "ReusePublicAliveSelections": [
+      "rnValue)))}).catch(e=>{k(e,a)})})},reusePublicAliveSelectionsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/ReusePublicAliveSelections`,{LanguageID:s,Token:e.token,PublicId:t.publicId,WithEventStatus:t.withEventStatus},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(w(e.data.ReturnValue)?null:c.ReuseAliveSelectionResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getLiveEventsStatusAsync:function(t,n){return new Promise((a,r)=>{l.a.post(`${o}/GetLiveEventsStatus`,{LanguageID:s,Token:e.token,UseLongPolling:!0,Ids:t,TimeStamp:n},i).then(e=>{T(e,r)&&a(e.data)}).catch(e=>{k(e,r)})})}}}function k(e){return e instanceof f&&e.result===d.a.SessionExpired}function O(e){return e instanceof g}"
+    ],
+    "TicketCancel": [
+      ".data.ReturnValue));n(t)}}).catch(e=>{k(e,a)})}),ticketCancelAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/TicketCancel`,{LanguageID:s,Token:e.token,TicketId:t.ticketId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketCancelResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},reuseAliveSelectionsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/ReuseAliveSelections`,{LanguageID:s,Token:e.token,TicketId:t.ticketId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(w(e.data.ReturnValue)?null:c.ReuseAliveSelectionResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},reusePublicAliveSelectionsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/ReusePu"
+    ],
+    "TicketCashOutSubmit": [
+      "a)})}),ticketCashOutSubmitAsync:t=>{const n=Object.assign({},i);return n.timeout=12e4,new Promise((a,r)=>{l.a.post(`${o}/TicketCashOutSubmit`,{LanguageID:s,Token:e.token,TicketId:t.ticketId,RateAcceptChangePercentage:t.rateAcceptChangePercentage,Cashout:t.cashout,CashoutAcceptedChangeType:t.cashoutAcceptedChangeType},n).then(e=>{T(e,r)&&e.data.Result===d.a.Success&&a(c.TicketCashOutResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,r)})})},ticketPrepareAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/TicketPrepare`,{LanguageID:s,Token:e.token,Ticket:t.Ticket,AccountTypeId:t.AccountTypeId,EventIdsForCbForbidCombs:t.EventIdsForCbForbidCombs,CanAddTechnicalInfoForDebug:S},i).then(e=>{T(e,a)&&e.data"
+    ],
+    "TicketOneTapBetStart": [
+      "Ts.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})}),ticketOneTapBetStartAsync:t=>new Promise((n,a)=>{l.a.post(`${o}/TicketOneTapBetStart`,{LanguageID:s,Token:e.token,ProposedStake:t},i).then(e=>{if(T(e,a)&&e.data.Result===d.a.Success){const t=c.TicketOneTapBetStartResponse.decode(O(e.data.ReturnValue));n(t)}}).catch(e=>{k(e,a)})}),ticketCancelAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/TicketCancel`,{LanguageID:s,Token:e.token,TicketId:t.ticketId},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketCancelResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},reuseAliveSelectionsAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/ReuseAliveSelections`,{LanguageID:s,To"
+    ],
+    "TicketPay": [
+      "return m(this,void 0,void 0,function*(){var n=yield a.ScoreAction(\"TicketPay\");return new Promise((a,r)=>{l.a.post(`${o}/TicketPay`,{LanguageID:s,Token:e.token,Ticket:t.Ticket,AccountTypeId:t.AccountTypeId,FreeTicketId:t.FreeTicketId,RecaptchaResponse:n,EventIdsForCbForbidCombs:t.EventIdsForCbForbidCombs,CanAddTechnicalInfoForDebug:S},i).then(e=>{T(e,r)&&e.data.Result===d.a.Success&&a(c.TicketConfirmResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,r)})})})},ticketDetailAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetTicketDetail`,{LanguageID:s,Token:e.token,Bet:{ID:t.ticketId},WithEventStatus:t.withEventStatus},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(w(e.data.ReturnValue)?null:c"
+    ],
+    "TicketPrepare": [
+      "O(e.data.ReturnValue)))}).catch(e=>{k(e,r)})})},ticketPrepareAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/TicketPrepare`,{LanguageID:s,Token:e.token,Ticket:t.Ticket,AccountTypeId:t.AccountTypeId,EventIdsForCbForbidCombs:t.EventIdsForCbForbidCombs,CanAddTechnicalInfoForDebug:S},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketPrepareResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},getUpcomingLiveEventsAsync:t=>new Promise((n,a)=>{l.a.post(`${o}/GetLiveUpcomingEvents`,{LanguageID:s,Token:e.token,UseLongPolling:!0,TimeStamp:t},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.CalendarEventsWithTs.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})}),ticketOneTapBetStartAs"
+    ],
+    "TicketValidate": [
+      "(e=>{T(e,a)&&n(e.data)}).catch(e=>{k(e,a)})})},ticketValidateAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/TicketValidate`,{LanguageID:s,Token:e.token,Ticket:t.Ticket,AccountTypeId:t.AccountTypeId,FreeTicketId:t.FreeTicketId,DoNotReportDifferentRate:t.DoNotReportDifferentRate,EventIdsForCbForbidCombs:t.EventIdsForCbForbidCombs,CanAddTechnicalInfoForDebug:!!S||void 0},i).then(e=>{T(e,a)&&e.data.Result===d.a.Success&&n(c.TicketResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,a)})})},ticketPayAsync:function(t){return m(this,void 0,void 0,function*(){var n=yield a.ScoreAction(\"TicketPay\");return new Promise((a,r)=>{l.a.post(`${o}/TicketPay`,{LanguageID:s,Token:e.token,Ticket:t.Ticket,AccountTyp"
+    ],
+    "getServerTime": [
+      ",0),t}function w(e){return\"\"===e}return{getServerTimeAsyncForTipos:function(t){return new Promise((n,a)=>{l.a.post(`${o}/getServerTime`,{LanguageID:s,Token:e.token,WithTokenCheck:!0===t||void 0},i).then(e=>{T(e,a)&&n(y(e.data.ReturnValue))}).catch(e=>{k(e,a)})})},getWebStandardEventAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetWebStandardEventExt`,{EventID:t.eventId,LanguageID:s,Token:e.token,UseLongPolling:!0,TimeStamp:t.timeStamp},i).then(e=>{if(T(e,a))if(e.data.Result===d.a.NoChange)n(null);else{let t=c.GetWebStandardEventExtResponse.decode(O(e.data.ReturnValue));n(t)}}).catch(e=>{k(e,a)})})},getWebStandardCbEventAsync:function(t){return new Promise((n,a)=>{l.a.post(`${o}/GetWebStandardCbEve",
+      "e.dateTimeFormater.toDate(t);return{getServerTimeAsyncForMts:function(u){return new Promise((d,p)=>{var m;s.a.post(`${a}/getServerTime`,{LanguageID:o,Token:l,WithTokenCheck:!0===u||void 0,SID:!0!==u||e.settings.isDebug?void 0:null!==(m=e.settings.userSecureId)&&void 0!==m?m:\"\"},{withCredentials:!0}).then(a=>{(function(a,o,s=!0){return a.data.Result==i.a.Failed?(t.error(\"Request failed\",a.data),o(new r.a(i.a.Failed)),!1):a.data.Result==i.a.SessionExpired?(e.tokenExpired(),o(new r.a(i.a.SessionExpired)),!1):(e.tokenOk(),s&&n.heartbeatSuccess(),!0)})(a,p)&&d(c(a.data.ReturnValue))}).catch(e=>{!function(e,t){s.a.isCancel(e)?t(new r.d):e instanceof Error?t(new r.b(e.message)):t(\"string\"!=typeof e?new r.b(\"An error i"
+    ],
+    "signalr": [
+      "this.handlers={},this.handlersForEventDetail={},this.apiLanguageId=n,this.apiToken=t,this.loggingService=c;const u=`${e}/signalr`;l.subscribeConnectionStatusChange(e=>{o.c.log(\"Signalr Status \"+e.toString()),this.connectionMonitorConnStatus=e,this.state==a.Disconnected&&this.connectionMonitorConnStatus==i.a.Connected&&this.reconnectSignalRAsync()}),this.hubConnection=$.hubConnection(u,{useDefaultPath:!1,logging:!1}),this.hubConnection.stateChanged(e=>{o.c.log(\"SignalR: stateChanged to \"+e.newState),c.info(\"SignalR: stateChanged\",e),this.state=e.newState}),this.hubConnection.disconnected(()=>{o.c.log(\"SignalR: disconected\"),c.info(\"SignalR: disconected\"),this.state=a.Disconnected,this.tryReconnectAfterSomeTimeAs"
+    ],
+    "webservices": [
+      "ponse:T,processError:k,toDate:y,dateToString:b,getBetDetailAsync:function(t,n){return new Promise((a,r)=>{l.a.post(`${n}/webservices/api/SportsBettingService.svc/BetDetail`,{LanguageID:s,Token:e.token,Bet:{ID:t}},i).then(e=>{T(e,r)&&a(e.data)}).catch(e=>{k(e,r)})})},getBetDetailPublicAsync:function(t,n){return new Promise((a,r)=>{l.a.post(`${n}/webservices/api/SportsBettingService.svc/BetDetailPbl`,{LanguageID:s,Token:e.token,PblId:t},i).then(e=>{T(e,r)&&a(e.data)}).catch(e=>{l.a.isCancel(e)||r(e)})})},createBuffer:O,isEncodedNull:w,getOtherTipsAsync:function(t,n){return new Promise((a,r)=>{l.a.post(`${o}/GetCouponLine`,{LanguageID:s,Token:e.token,EventId:t,LineNumber:n},i).then(e=>{T(e,r)&&e.data.Result===d.a.",
+      "(e,r)&&a(e.data)}).catch(e=>{k(e,r)})})},getBetDetailPublicAsync:function(t,n){return new Promise((a,r)=>{l.a.post(`${n}/webservices/api/SportsBettingService.svc/BetDetailPbl`,{LanguageID:s,Token:e.token,PblId:t},i).then(e=>{T(e,r)&&a(e.data)}).catch(e=>{l.a.isCancel(e)||r(e)})})},createBuffer:O,isEncodedNull:w,getOtherTipsAsync:function(t,n){return new Promise((a,r)=>{l.a.post(`${o}/GetCouponLine`,{LanguageID:s,Token:e.token,EventId:t,LineNumber:n},i).then(e=>{T(e,r)&&e.data.Result===d.a.Success&&a(c.GetCouponLineOperationResponse.decode(O(e.data.ReturnValue)))}).catch(e=>{k(e,r)})})},reportProblemToServer:function(t,n,a){try{let c=(new Date).getTime(),u=r.Error+\"#\"+n.length,d=v.get(u);(void 0===d||c-a>d)&&(l."
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+playwright
+httpx
+python-dateutil
+pytest
+fastapi
+uvicorn

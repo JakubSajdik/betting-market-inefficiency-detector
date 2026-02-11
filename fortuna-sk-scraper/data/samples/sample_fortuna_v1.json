@@ -1,0 +1,31 @@
+{
+  "events": [
+    {
+      "id": "evt-123",
+      "league": "Premier League",
+      "name": "Team A vs Team B",
+      "startTime": "2026-02-10T19:00:00Z",
+      "participants": {
+        "home": "Team A",
+        "away": "Team B"
+      },
+      "markets": [
+        {
+          "key": "1X2",
+          "selections": [
+            { "name": "Home", "odds": 1.85 },
+            { "name": "Draw", "odds": 3.4 },
+            { "name": "Away", "odds": 4.2 }
+          ]
+        },
+        {
+          "label": "Over/Under 2.5",
+          "selections": [
+            { "name": "Over 2.5", "odds": "1,90" },
+            { "name": "Under 2.5", "odds": "1.90" }
+          ]
+        }
+      ]
+    }
+  ]
+}

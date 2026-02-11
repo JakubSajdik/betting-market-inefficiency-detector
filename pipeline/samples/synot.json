@@ -1,0 +1,52 @@
+{
+  "bookmaker": "synottip_sk",
+  "sport": "football",
+  "odds": [
+    {
+      "bookmaker": "synottip_sk",
+      "sport": "football",
+      "event_id": "syn-555",
+      "event_name": "Team C vs Team D",
+      "league_name": "Fortuna Liga",
+      "start_time_utc": "2026-02-12T19:00:00Z",
+      "market_name": "Zapas",
+      "selection_name": "1",
+      "market_key": "mk-syn-555-1",
+      "odds_decimal": 2.05,
+      "scraped_at_utc": "2026-02-11T12:00:00Z",
+      "source_url": "https://sport.synottip.sk",
+      "raw": { "synottip": { "market_id": "m1", "selection_id": "s1" } }
+    },
+    {
+      "bookmaker": "synottip_sk",
+      "sport": "football",
+      "event_id": "syn-555",
+      "event_name": "Team C vs Team D",
+      "league_name": "Fortuna Liga",
+      "start_time_utc": "2026-02-12T19:00:00Z",
+      "market_name": "Zapas",
+      "selection_name": "X",
+      "market_key": "mk-syn-555-x",
+      "odds_decimal": 3.25,
+      "scraped_at_utc": "2026-02-11T12:00:00Z",
+      "source_url": "https://sport.synottip.sk",
+      "raw": { "synottip": { "market_id": "m1", "selection_id": "sX" } }
+    },
+    {
+      "bookmaker": "synottip_sk",
+      "sport": "football",
+      "event_id": "syn-555",
+      "event_name": "Team C vs Team D",
+      "league_name": "Fortuna Liga",
+      "start_time_utc": "2026-02-12T19:00:00Z",
+      "market_name": "Zapas",
+      "selection_name": "2",
+      "market_key": "mk-syn-555-2",
+      "odds_decimal": 3.6,
+      "scraped_at_utc": "2026-02-11T12:00:00Z",
+      "source_url": "https://sport.synottip.sk",
+      "raw": { "synottip": { "market_id": "m1", "selection_id": "s2" } }
+    }
+  ]
+}
+

@@ -1,0 +1,1216 @@
+
+
+<!DOCTYPE html>
+<html lang="en"  data-product="26.01.260126.02.Stable @ 20260126 / c7882cb74932e6ebfb399ad752d28c0b0038b8ee">
+<head>
+
+    <script type="text/javascript">
+    
+        (function () {
+            if (document.location.hash.indexOf("#/") === 0) {
+                //document.location.assign(document.location.href.substring(0, document.location.href.length - document.location.hash.length));
+                var hashStart = document.location.href.indexOf(document.location.hash);
+                if (hashStart > 0) {
+
+                    
+
+                        var hashToUse = document.location.hash.substr(1);
+                    var hashQueryStart = hashToUse.indexOf("?");
+                    if (hashQueryStart >= 0) {
+                        hashToUse = hashToUse.substring(0, hashQueryStart);
+                    }
+
+                    var location = document.location;
+                    var newLocation = location.origin;
+                    if (location.pathname === "" || location.pathname == "/") {
+                        newLocation += hashToUse;
+                    } else if (location.pathname === "/live" || location.pathname === "/live/") {
+                        newLocation += "/live" + hashToUse;
+                    } else {
+                        console.error("Unexpected url with hash");
+                        return;
+                    }
+                    if (location.search) {
+                        newLocation += location.search;
+                    }
+                    document.location.assign(newLocation);
+
+                }
+            }
+        })();
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>SYNOT TIP, a.s. | Kurzov&#233; st&#225;vky</title>
+
+    <meta id="ctl00_ctl00_viewport" name="viewport" content="width=device-width" />
+
+        <meta name="description" content="Tipovanie a st&#225;vkovanie je vďaka našej bohatej ponuke v sekcii KURZOV&#201; ST&#193;VKY prehľadn&#233; a jednoduch&#233;." />
+        <meta name="keywords" content="kurzov&#233; st&#225;vky, tipovanie, st&#225;vkovanie, hokej, futbal, tenis, online tipovanie, online st&#225;vkovanie, šport, tipy, kurz" />
+        <meta name="author" content="SYNOT TIP, a.s." />
+        <meta name="publisher" content="SYNOT TIP, a.s." />
+        <meta name="publisher-email" content="synottip@synottip.sk" />
+        <meta name="copyright" content="Copyright &#169; 2019 SYNOT TIP, a.s." />
+
+
+
+
+
+
+
+    <link rel="manifest" href="/Content/SharedComponents/WebParts__Synottip/WebIcons/manifest.json">
+    <link rel="apple-touch-icon" sizes="180x180" href="/Content/SharedComponents/WebParts__Synottip/WebIcons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/Content/SharedComponents/WebParts__Synottip/WebIcons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/Content/SharedComponents/WebParts__Synottip/WebIcons/favicon-16x16.png">
+    <link rel="shortcut icon" href="/Content/SharedComponents/WebParts__Synottip/WebIcons/favicon.ico">
+        <link rel="mask-icon" href="/Content/SharedComponents/WebParts__Synottip/WebIcons/safari-pinned-tab.svg" color="#e31e39">
+        <meta name="msapplication-TileColor" content="#e31e39">
+        <meta name="msapplication-config" content="/Content/SharedComponents/WebParts__Synottip/WebIcons/browserconfig.xml">
+
+
+<meta name="apple-mobile-web-app-title" content="SYNOT TIP Kurzov&#233; st&#225;vky" />
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+
+
+
+        <script type="text/javascript" data-cookieconsent="ignore">
+            if (screen.width < 1024) {
+                var mvp = document.getElementById("ctl00_ctl00_viewport");
+                mvp.setAttribute("content", "width=1024, maximum-scale=1");
+            }
+        </script>
+
+
+
+
+    <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-culture="SK" data-cbid="4bc9f133-99e1-4252-9b09-f26db00bf89c" data-blockingmode="auto" type="text/javascript" data-test-role="cookies-policy"></script>
+
+
+    <script type="text/javascript" data-cookieconsent="ignore">
+        var settingsCustom = {};
+        var easit = {};
+    </script>
+
+    <link href="/bundles/css_v3?v=L7wDbYBqnjeTXV2C3wOeR1QMMtbxKfB2aJoVI9ss6Og1" rel="stylesheet"/>
+
+
+    <script type="text/javascript" data-cookieconsent="ignore" src="/bundles/basic-scripts_v3?v=VaFJ8HhY3ftykWki1g5azSUAXh3x4WRMCpN78_u2d_s1"></script>
+
+
+
+
+
+<link href="/bundles/bundle-w?v=7Jh4rkykmGtgZFrug-z-VZX4MBCMWiN6r129SoL4aq01" rel="stylesheet"/>
+
+
+<script type="text/javascript" data-cookieconsent="ignore" src="/bundles/bundle-scripts-w?v=zGoK_MdVaSD7hLC3U4LBlXLj3ShpRRN-upd19xKxyQk1"></script>
+
+
+        <link rel="preload" href="/reactw/js/vendors.min.js?t=2601261107" as="script" type="text/javascript" crossorigin="anonymous" />
+        <link rel="preload" href="/reactw/js/app.min.js?t=2601261107" as="script" type="text/javascript" crossorigin="anonymous" />
+        <script type="text/javascript" data-cookieconsent="ignore">
+        (function () {
+
+        var head = document.getElementsByTagName("head")[0];
+
+        function loadBig() {
+            var script = document.createElement("script");
+            script.defer = true; 
+            script.crossOrigin = "anonymous";
+            script.type = "module";
+            script.setAttribute("data-cookieconsent", "ignore");
+            script.onload = function () { easit.sbBigScriptLoaded && easit.sbBigScriptLoaded() };
+            script.src = '/reactw/js/app.min.js?t=2601261107';
+            head.appendChild(script);
+        }
+
+        var script = document.createElement("script");
+            script.async = true;
+            script.crossOrigin = "anonymous";
+            script.type = "module";
+            script.setAttribute("data-cookieconsent", "ignore");
+        script.onload = function () { loadBig() };
+        script.src = '/reactw/js/vendors.min.js?t=2601261107';
+        head.appendChild(script);
+    })();
+        </script>
+
+
+<style type="text/css">
+
+        body {
+            background: #494949;
+        }
+
+        header {
+            -webkit-box-shadow: 0px 6px 6px 0px rgba(0,0,0,0.15);
+            -moz-box-shadow: 0px 6px 6px 0px rgba(0,0,0,0.15);
+            box-shadow: 0px 6px 6px 0px rgba(0,0,0,0.15);
+        }
+
+        .easitPopup .modal-dialog {
+            max-width: 758px;
+        }
+
+        .easitPopup .modal-header {
+            display: block;
+            /*align-items: unset;*/
+        }
+
+        .easitPopup .row {
+            display: block;
+            flex: none;
+        }
+
+        .easitPopup .modal-body {
+            flex: none;
+        }
+
+        .easitPopup .col-sm-3, .easitPopup .col-sm-5, .easitPopup .col-sm-6, .easitPopup .col-sm-12 {
+            max-width: unset;
+        }
+
+        .easitPopup .visible-xs {
+            width:100%;
+        }
+
+</style>
+
+    
+
+        <!-- SharedJs script -->
+        <script type="text/javascript" data-cookieconsent="ignore" src="https://moj.synottip.sk/SharedJs.ashx" async="async"></script>
+
+<!-- Google Tag Manager --><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NTDL6MD');</script>
+
+
+</head>
+<body class=" ">
+
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NTDL6MD" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!--End Google Tag Manager(noscript)-->
+
+
+<div class="notification-dialog ">
+    <div class="content-wrapper">
+        <img src="/Content/v3/Images/notification-icon-sk.png" class="notification-icon" alt="Logo" loading="lazy" />
+        <div class="content">
+            <div class="info-text">
+                Zapni si naše upozornenia a z&#237;skaj inform&#225;cie o novink&#225;ch a akci&#225;ch ako prv&#253;.
+            </div>
+            <div class="error-text" style="display:none;">
+            </div>
+            <div class="notification-buttons normal">
+                <button class="hide-notification-dialog btn-link">Nie ďakujem</button>
+                <button class="show-permission-dialog btn btn-ok"><span class="fas fa-spinner fa-spin" style="display:none;"></span> ZAPN&#218;Ť</button>
+            </div>
+            <div class="notification-buttons error" style="display:none;">
+                <button class="btn-link">Odložiť</button>
+                <button class="btn-again"><span class="fas fa-spinner fa-spin" style="display:none;"></span> ZNOVA</button>
+            </div>
+        </div>
+    </div>
+    <input type="hidden" name="error_text_general" value="Nepodarilo sa aktualizovať nastavenie" />
+    <input type="hidden" name="error_text_perm_denied" value="Pre prij&#237;manie spr&#225;v mus&#237;te povoliť vo svojom prehľad&#225;vači notifik&#225;cie." />
+</div>
+
+
+
+
+
+<script src="/Content/sharedComponents/headerFooter/scripts/layout.js?t=2601261107 "></script>
+
+
+
+
+
+
+
+<!-- Header -->
+<header class="header header--2020" data-test-role="HEADER">
+    
+        <div class="header__top-row top-row">
+            <div class="header__container header__container--top-row">
+                <div class="top-row__time">
+                        <p class="jclock"></p>
+
+                    
+                </div>
+                <ul class="top-row__menu">
+                        <li class="top-row__menu-item"><a href="https://www.synottip.sk/spolupraca" class="top-row__menu-anchor"  = data-test-role="header__top-menu__item"  rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Spolupr&#225;ca'); return true;">Spolupr&#225;ca</a></li>
+                        <li class="top-row__menu-item"><a href="https://www.synottip.sk/o-spolocnosti" class="top-row__menu-anchor"  = data-test-role="header__top-menu__item"  rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('O spoločnosti'); return true;">O spoločnosti</a></li>
+                        <li class="top-row__menu-item"><a href="https://www.synottip.sk/kontakty" class="top-row__menu-anchor"  = data-test-role="header__top-menu__item"  rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Kontakty'); return true;">Kontakty</a></li>
+                        <li class="top-row__menu-item"><a href="https://moj.synottip.sk/profil/poslanie-hesla" class="top-row__menu-anchor anonymous"  = data-test-role="header__top-menu__item login__forgotten-password"  rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Zabudli ste heslo?'); return true;">Zabudli ste heslo?</a></li>
+                </ul>
+            </div>
+        </div>
+
+    <div class="header__middle-row middle-row">
+        <div class="header__container header__container--middle-row">
+            <div class="middle-row__container middle-row__container--logo">
+                <div class="logo">
+                    <a href="/" class="logo__anchor" onclick="window.easitSHFManager.sendHeaderClick('logo'); return true;">
+                        <img src="/Content/sharedComponents/headerFooter/images/synottip-logo-sb-sk.png" width="146" height="43"= alt="Synottip" class="logo__image" data-test-role="header__logo" />
+                    </a>
+                </div>
+            </div>
+            <div class="middle-row__container mobile-menu" data-test-role="menu-mobile">
+                <a onclick="easitSHFManager.toggleLogin()" class="mobile-menu__button mobile-menu__button--user" id="header__loginButton" data-test-role="menu-mobile__toggle menu-mobile__toggle--login menu-mobile__toggle--player header--open-langs">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="mobile-menu__icon"><path d="M224 256c70.7 0 128-57.3 128-128S294.7 0 224 0 96 57.3 96 128s57.3 128 128 128zm89.6 32h-16.7c-22.2 10.2-46.9 16-72.9 16s-50.6-5.8-72.9-16h-16.7C60.2 288 0 348.2 0 422.4V464c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48v-41.6c0-74.2-60.2-134.4-134.4-134.4z" /></svg>
+                </a>
+                <a onclick="easitSHFManager.toggleMenu()" class="mobile-menu__button mobile-menu__button--menu" id="menuButton" data-test-role="menu-mobile__toggle menu-mobile__toggle--main">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="mobile-menu__icon"><path d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z" /></svg>
+                </a>
+            </div>
+            <div class="middle-row__container">
+                <ul class="middle-row__menu middle-row__menu--sk" id="menuContainer">
+                    <li class="middle-row__menu-item" onmouseover="easitSHFManager.toggleSubMenu(event.target)">
+                        <a href="https://www.synottip.sk/" class="middle-row__menu-anchor" data-test-role="header__main-menu__item" data-id="home" rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('home'); return true;">
+                            
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" style="height: 18px; width: 20px"><path d="M280.37 148.26L96 300.11V464a16 16 0 0 0 16 16l112.06-.29a16 16 0 0 0 15.92-16V368a16 16 0 0 1 16-16h64a16 16 0 0 1 16 16v95.64a16 16 0 0 0 16 16.05L464 480a16 16 0 0 0 16-16V300L295.67 148.26a12.19 12.19 0 0 0-15.3 0zM571.6 251.47L488 182.56V44.05a12 12 0 0 0-12-12h-56a12 12 0 0 0-12 12v72.61L318.47 43a48 48 0 0 0-61 0L4.34 251.47a12 12 0 0 0-1.6 16.9l25.5 31A12 12 0 0 0 45.15 301l235.22-193.74a12.19 12.19 0 0 1 15.3 0L530.9 301a12 12 0 0 0 16.9-1.6l25.5-31a12 12 0 0 0-1.7-16.93z" /></svg>
+                        </a>
+                    </li>
+
+
+                        <li class="middle-row__menu-item  " onmouseover="easitSHFManager.toggleSubMenu(event.target)"  >
+                            <a href="https://casino.synottip.sk" class="middle-row__menu-anchor" data-test-role="header__main-menu__item"    rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('ONLINE CASINO'); return true;">ONLINE CASINO</a>
+                                <a class="middle-row__mobile-caret" onclick="easitSHFManager.toggleMenuCaret()">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512" height="19px" width="10px"><path d="M31.7 239l136-136c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9L127.9 256l96.4 96.4c9.4 9.4 9.4 24.6 0 33.9L201.7 409c-9.4 9.4-24.6 9.4-33.9 0l-136-136c-9.5-9.4-9.5-24.6-.1-34z" /></svg>
+                                </a>
+                                <ul class="middle-row__submenu">
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://casino.synottip.sk/document/?code=GamePlanKAS" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Hern&#253; pl&#225;n'); return true;">Hern&#253; pl&#225;n</a>
+                                        </li>
+                                </ul>
+                        </li>
+                        <li class="middle-row__menu-item  " onmouseover="easitSHFManager.toggleSubMenu(event.target)"  >
+                            <a href="https://casino.synottip.sk?action=category-LiveDealer" class="middle-row__menu-anchor" data-test-role="header__main-menu__item"    rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('LIVE CASINO'); return true;">LIVE CASINO</a>
+                                <a class="middle-row__mobile-caret" onclick="easitSHFManager.toggleMenuCaret()">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512" height="19px" width="10px"><path d="M31.7 239l136-136c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9L127.9 256l96.4 96.4c9.4 9.4 9.4 24.6 0 33.9L201.7 409c-9.4 9.4-24.6 9.4-33.9 0l-136-136c-9.5-9.4-9.5-24.6-.1-34z" /></svg>
+                                </a>
+                                <ul class="middle-row__submenu">
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://casino.synottip.sk/document/?code=GamePlanKAS" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Hern&#253; pl&#225;n'); return true;">Hern&#253; pl&#225;n</a>
+                                        </li>
+                                </ul>
+                        </li>
+                        <li class="middle-row__menu-item middle-row__menu-item--desktop-expanded " onmouseover="easitSHFManager.toggleSubMenu(event.target)"  data-is-default="1"  >
+                            <a href="https://sport.synottip.sk" class="middle-row__menu-anchor" data-test-role="header__main-menu__item"    rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('KURZY'); return true;">KURZY</a>
+                                <a class="middle-row__mobile-caret" onclick="easitSHFManager.toggleMenuCaret()">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512" height="19px" width="10px"><path d="M31.7 239l136-136c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9L127.9 256l96.4 96.4c9.4 9.4 9.4 24.6 0 33.9L201.7 409c-9.4 9.4-24.6 9.4-33.9 0l-136-136c-9.5-9.4-9.5-24.6-.1-34z" /></svg>
+                                </a>
+                                <ul class="middle-row__submenu">
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://www.synottip.sk/herny-plan" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Hern&#253; pl&#225;n'); return true;">Hern&#253; pl&#225;n</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://www.synottip.sk/pomoc" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Pomoc'); return true;">Pomoc</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://s5.sir.sportradar.com/synottip/sk/" class="middle-row__submenu-anchor"  target = "_blank"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Štatistiky'); return true;">Štatistiky</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://www.synottip.sk/pobocky" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Zoznam pobočiek'); return true;">Zoznam pobočiek</a>
+                                        </li>
+                                </ul>
+                        </li>
+                        <li class="middle-row__menu-item  " onmouseover="easitSHFManager.toggleSubMenu(event.target)"  >
+                            <a href="https://sport.synottip.sk/live" class="middle-row__menu-anchor" data-test-role="header__main-menu__item"  data-id="live"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('LIVE ST&#193;VKY'); return true;">LIVE ST&#193;VKY</a>
+                                <a class="middle-row__mobile-caret" onclick="easitSHFManager.toggleMenuCaret()">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512" height="19px" width="10px"><path d="M31.7 239l136-136c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9L127.9 256l96.4 96.4c9.4 9.4 9.4 24.6 0 33.9L201.7 409c-9.4 9.4-24.6 9.4-33.9 0l-136-136c-9.5-9.4-9.5-24.6-.1-34z" /></svg>
+                                </a>
+                                <ul class="middle-row__submenu">
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://www.synottip.sk/herny-plan" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Hern&#253; pl&#225;n'); return true;">Hern&#253; pl&#225;n</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://www.synottip.sk/pomoc" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Pomoc'); return true;">Pomoc</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://www.synottip.sk/pobocky" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Zoznam pobočiek'); return true;">Zoznam pobočiek</a>
+                                        </li>
+                                </ul>
+                        </li>
+                        <li class="middle-row__menu-item  " onmouseover="easitSHFManager.toggleSubMenu(event.target)"  >
+                            <a href="https://poker.synottip.sk" class="middle-row__menu-anchor poker" data-test-role="header__main-menu__item"    rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('POKER'); return true;">POKER</a>
+                                <a class="middle-row__mobile-caret" onclick="easitSHFManager.toggleMenuCaret()">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512" height="19px" width="10px"><path d="M31.7 239l136-136c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9L127.9 256l96.4 96.4c9.4 9.4 9.4 24.6 0 33.9L201.7 409c-9.4 9.4-24.6 9.4-33.9 0l-136-136c-9.5-9.4-9.5-24.6-.1-34z" /></svg>
+                                </a>
+                                <ul class="middle-row__submenu">
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://poker.synottip.sk/Info.aspx?infoid=GamePlanPoker" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Hern&#253; pl&#225;n'); return true;">Hern&#253; pl&#225;n</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://poker.synottip.sk/Info.aspx?infoid=PomocPoker" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Pomoc'); return true;">Pomoc</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://poker.synottip.sk/FastCashGames" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Quick Cash'); return true;">Quick Cash</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://poker.synottip.sk/Tables.aspx?Filter_ForFun=false" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Cash game'); return true;">Cash game</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://poker.synottip.sk/Tournaments.aspx" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Turnaje'); return true;">Turnaje</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://poker.synottip.sk/Tables.aspx?Filter_ForFun=true" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Fun Poker'); return true;">Fun Poker</a>
+                                        </li>
+                                </ul>
+                        </li>
+                        <li class="middle-row__menu-item  " onmouseover="easitSHFManager.toggleSubMenu(event.target)"  >
+                            <a href="https://ezreby.synottip.sk/" class="middle-row__menu-anchor" data-test-role="header__main-menu__item"    rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('EŽREBY'); return true;">EŽREBY</a>
+                                <a class="middle-row__mobile-caret" onclick="easitSHFManager.toggleMenuCaret()">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512" height="19px" width="10px"><path d="M31.7 239l136-136c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9L127.9 256l96.4 96.4c9.4 9.4 9.4 24.6 0 33.9L201.7 409c-9.4 9.4-24.6 9.4-33.9 0l-136-136c-9.5-9.4-9.5-24.6-.1-34z" /></svg>
+                                </a>
+                                <ul class="middle-row__submenu">
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://ezreby.synottip.sk/document/?code=GamePlanZreby" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Hern&#253; pl&#225;n'); return true;">Hern&#253; pl&#225;n</a>
+                                        </li>
+                                </ul>
+                        </li>
+                        <li class="middle-row__menu-item  " onmouseover="easitSHFManager.toggleSubMenu(event.target)"  >
+                            <a href="https://virtuals.synottip.sk/" class="middle-row__menu-anchor" data-test-role="header__main-menu__item"    rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('VIRTU&#193;LKY'); return true;">VIRTU&#193;LKY</a>
+                                <a class="middle-row__mobile-caret" onclick="easitSHFManager.toggleMenuCaret()">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512" height="19px" width="10px"><path d="M31.7 239l136-136c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9L127.9 256l96.4 96.4c9.4 9.4 9.4 24.6 0 33.9L201.7 409c-9.4 9.4-24.6 9.4-33.9 0l-136-136c-9.5-9.4-9.5-24.6-.1-34z" /></svg>
+                                </a>
+                                <ul class="middle-row__submenu">
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://www.synottip.sk/herny-plan" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Hern&#253; pl&#225;n'); return true;">Hern&#253; pl&#225;n</a>
+                                        </li>
+                                        <li class="middle-row__submenu-item">
+                                            <a href="https://www.synottip.sk/pobocky" class="middle-row__submenu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('Zoznam pobočiek'); return true;">Zoznam pobočiek</a>
+                                        </li>
+                                </ul>
+                        </li>
+                        <li class="middle-row__menu-item  " onmouseover="easitSHFManager.toggleSubMenu(event.target)"  >
+                            <a href="https://www.synottipclub.sk/" class="middle-row__menu-anchor" data-test-role="header__main-menu__item"    rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('HERNE'); return true;">HERNE</a>
+                        </li>
+                        <li class="middle-row__menu-item  " onmouseover="easitSHFManager.toggleSubMenu(event.target)"  >
+                            <a href="https://moj.synottip.sk/promoakcie" class="middle-row__menu-anchor" data-test-role="header__main-menu__item"    rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('AKCIE'); return true;">AKCIE</a>
+                        </li>
+                        <li class="middle-row__menu-item  " onmouseover="easitSHFManager.toggleSubMenu(event.target)"  >
+                            <a href="https://www.synottip.sk/vernostny-program" class="middle-row__menu-anchor" data-test-role="header__main-menu__item"    rel="noopener" onclick="window.easitSHFManager.sendHeaderClick('BONUSY'); return true;">BONUSY</a>
+                        </li>
+
+
+
+
+                        <li class="middle-row__menu-item middle-row__mobile-socials">
+                                        <a href="https://www.facebook.com/SYNOTtipsk-106390524244916" class="middle-row__mobile-socials-icon" target="_blank" onclick="window.easitSHFManager.sendHeaderClick('FB'); return true;" rel="noopener">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="height: 34px; width: 30px;"><path d="M400 32H48A48 48 0 0 0 0 80v352a48 48 0 0 0 48 48h137.25V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.27c-30.81 0-40.42 19.12-40.42 38.73V256h68.78l-11 71.69h-57.78V480H400a48 48 0 0 0 48-48V80a48 48 0 0 0-48-48z" /></svg>
+                                        </a>
+                                        <a href="https://www.instagram.com/synottip_slovensko" class="middle-row__mobile-socials-icon" target="_blank" onclick="window.easitSHFManager.sendHeaderClick('Instagram'); return true;" rel="noopener">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="height: 34px; width: 30px;"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" /></svg>
+                                        </a>
+                                        <a href="https://www.youtube.com/channel/UCCc6d5Sf7zipiursKkzuoyg" class="middle-row__mobile-socials-icon" target="_blank" onclick="window.easitSHFManager.sendHeaderClick('YouTube'); return true;" rel="noopener">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" style="height: 34px; width: 38px;"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z" /></svg>
+                                        </a>
+                        </li>
+                </ul>
+            </div>
+            <div class="middle-row__container--right middle-row__container">
+                <div class="middle-row__info middle-row__info--cz">
+                                                                <div class="middle-row__socials">
+                                        <a href="https://www.facebook.com/SYNOTtipsk-106390524244916" class="middle-row__icon" target="_blank" onclick="window.easitSHFManager.sendHeaderClick('FB'); return true;" rel="noopener">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="height: 24px; width: 21px"><path d="M400 32H48A48 48 0 0 0 0 80v352a48 48 0 0 0 48 48h137.25V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.27c-30.81 0-40.42 19.12-40.42 38.73V256h68.78l-11 71.69h-57.78V480H400a48 48 0 0 0 48-48V80a48 48 0 0 0-48-48z" /></svg>
+                                        </a>
+                                        <a href="https://www.instagram.com/synottip_slovensko" class="middle-row__icon" target="_blank" onclick="window.easitSHFManager.sendHeaderClick('Instagram'); return true;" rel="noopener">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="height: 24px; width: 21px"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" /></svg>
+                                        </a>
+                                        <a href="https://www.youtube.com/channel/UCCc6d5Sf7zipiursKkzuoyg" class="middle-row__icon" target="_blank" onclick="window.easitSHFManager.sendHeaderClick('YouTube'); return true;" rel="noopener">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" style="height: 24px; width: 27px"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z" /></svg>
+                                        </a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+        <div class="header__bottom-row bottom-row" id="loginContainer">
+            <div class="header__container header__container--bottom-row">
+                <form action="/" method="post" class="bottom-row__form" id="loginForm" onsubmit="if (window.sessionStorage) { window.sessionStorage.setItem('RedTo', document.location.href); } return true;" data-test-role="login">
+                                        <input type="hidden" name="urlref" value="https://sport.synottip.sk/" />
+                    <div class="bottom-row__form-group">
+                        <span class="bottom-row__person-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="height: 16px; width: 14px;"><path d="M224 256c70.7 0 128-57.3 128-128S294.7 0 224 0 96 57.3 96 128s57.3 128 128 128zm89.6 32h-16.7c-22.2 10.2-46.9 16-72.9 16s-50.6-5.8-72.9-16h-16.7C60.2 288 0 348.2 0 422.4V464c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48v-41.6c0-74.2-60.2-134.4-134.4-134.4z" /></svg>
+                        </span>
+                        <input type="text" name="login" data-test-role="login__user-name" placeholder="meno" class="bottom-row__input" />
+                        <input type="password" name="password" data-test-role="login__password" placeholder="heslo" class="bottom-row__input" />
+                    </div>
+                    <div class="bottom-row__form-group">
+                        <button type="submit" class="bottom-row__button" data-role="login__submit" data-test-role="login__submit">Prihl&#225;siť</button>
+                        <a onclick="document.location='https://moj.synottip.sk/registracia'" class="bottom-row__button--secondary" data-test-role="login__register">Zaregistrujte sa!</a>
+                    </div>
+                        <div class="bottom-row__form-group bottom-row__form-group--feedback" data-role="login__error-message"  style="display:none;" >
+                            <div>
+                            </div>
+                        </div>
+                </form>
+                <a href="https://moj.synottip.sk/profil/poslanie-hesla" class="display-none forgotten-password" data-test-role="login__forgotten-password">Zabudli ste heslo?</a>
+
+
+            </div>
+        </div>
+            <script type="text/javascript">
+                (function () {
+
+                    $("#loginContainer [data-role='login__submit']").click(function (e) {
+                        e.preventDefault();
+                        login();
+                    });
+
+                    function login() {
+                        var loginSubmitBtn = $("#loginContainer [data-role='login__submit']");
+                        var errorMessagePlace = $("#loginContainer [data-role='login__error-message']");
+                        errorMessagePlace.text("");
+                        errorMessagePlace.hide();
+                        loginSubmitBtn.addClass("bottom-row__button--loading");
+                        $.ajax({
+                            url: '/player/login-ajax',
+                            type: 'post',
+                            data: $('#loginContainer form').serialize(),
+                            datatype: "application/json",
+                            timeout: 30000,
+                            success: function (responseJson) {
+                                var response;
+                                try {
+                                    response = JSON.parse(responseJson);
+                                } catch (e) {
+                                    if (console && console.log) {
+                                        console.log("Error parsing json");
+                                    }
+                                    response = { IsOk: false, AuthenticationResultText: "Chyba pri komunikácii so serverom" };
+                                }
+
+                                if (response.IsOk) {
+                                    window.parent.location.reload();
+                                    return;
+                                }
+
+                                var regexp = /\<script/i;
+                                if (response.AuthenticationResultText && regexp.test(response.AuthenticationResultText)) {
+                                    response.AuthenticationResultText = "Chyba pri komunikácii so serverom";
+                                }
+
+                                loginSubmitBtn.removeClass('disabled'); 
+                                loginSubmitBtn.removeClass("bottom-row__button--loading");
+                                errorMessagePlace.html(response.AuthenticationResultText);
+                                errorMessagePlace.show();
+                            },
+                            error: function () {
+                                loginSubmitBtn.removeClass('disabled'); 
+                                loginSubmitBtn.removeClass("bottom-row__button--loading");
+                                errorMessagePlace.text("Chyba pri komunikácii so serverom");
+                                errorMessagePlace.show();
+                            }
+                        });
+                    }
+                })();
+            </script>
+</header>
+
+<script type="text/javascript" data-cookieconsent="ignore">
+
+    var easitSHFManager = (function(){
+
+        function formatTime(seconds) {
+            var sec_num = seconds;
+            var hours = Math.floor(sec_num / 3600);
+            var minutes = Math.floor((sec_num - (hours * 3600)) / 60);
+            var seconds = sec_num - (hours * 3600) - (minutes * 60);
+
+            if (hours < 10) { hours = "0" + hours; }
+            if (minutes < 10) { minutes = "0" + minutes; }
+            if (seconds < 10) { seconds = "0" + seconds; }
+
+            return hours + ':' + minutes + ':' + seconds;
+        }
+
+        function displayFromLastLoginTimer() {
+            var seconds = $('#secondsFromLastLogin').val();
+            $('.fromLastLogin').html(formatTime(seconds));
+            $('#secondsFromLastLogin').val(++seconds);
+            setTimeout(easitSHFManager.displayFromLastLoginTimer, 1000);
+        }
+
+        var $loginButton = $("#header__loginButton");
+        var loginButtonClass = "mobile-menu__button--user-toggled";
+        var loginContainer = document.getElementById("loginContainer");
+        var loginContainerClass = "header__bottom-row--expanded";
+        var loginForm = document.getElementById("loginForm");
+        var loginFormClass = "bottom-row__form--expanded";
+        var menuButton = document.getElementById("menuButton");
+        var menuButtonClass = "mobile-menu__button--menu-toggled"; 
+        var menuContainer = document.getElementById("menuContainer")
+        var menuContainerClass = "middle-row__menu--toggled";
+
+        function toggleLogin() {
+            event.preventDefault();
+            toggleLoginRaw();
+        }
+
+        function toggleLoginRaw() {
+
+                
+                if (menuButton.classList.contains(menuButtonClass)) {
+                    toggleMenu();
+            }
+                $loginButton.toggleClass(loginButtonClass);
+                loginContainer.classList.contains(loginContainerClass) ? loginContainer.classList.remove(loginContainerClass) : loginContainer.classList.add(loginContainerClass);
+                loginForm.classList.contains(loginFormClass) ? loginForm.classList.remove(loginFormClass) : loginForm.classList.add(loginFormClass);
+                
+        }
+
+        function toggleMenu() {
+            event.preventDefault();
+            if ($loginButton.hasClass(loginButtonClass)) {
+                toggleLoginRaw();
+            }
+            menuButton.classList.contains(menuButtonClass) ? menuButton.classList.remove(menuButtonClass) : menuButton.classList.add(menuButtonClass);
+            menuContainer.classList.contains(menuContainerClass) ? menuContainer.classList.remove(menuContainerClass) : menuContainer.classList.add(menuContainerClass);
+        }
+
+        function toggleMenuCaret() {
+            event.preventDefault();
+            $target = $(event.target);
+            var container = $target.closest(".middle-row__menu-item");
+            var containerExpanded = "middle-row__menu-item--mobile-expanded";
+            var caret = $target.closest(".middle-row__mobile-caret");
+            var caretExpanded = "middle-row__mobile-caret--toggled";
+            container.toggleClass(containerExpanded);
+            caret.toggleClass(caretExpanded);
+        }
+
+        var isExitSet = false;
+        var exitTimeouts = {};
+
+        function toggleSubMenu(element) {
+            var menuList = document.querySelectorAll(".middle-row__menu-item");
+            var menuItemClass = "middle-row__menu-item--desktop-expanded";
+            for (var i = 0; i < menuList.length; i++) {
+                if (menuList[i].classList.contains(menuItemClass)) {
+                    menuList[i].classList.remove(menuItemClass);
+                    if (exitTimeouts[i]) {
+                        clearTimeout(exitTimeouts[i]);
+                    }
+                    exitTimeouts[i] = undefined;
+                }
+
+                if (!isExitSet) {
+                    $(menuList[i]).mouseout(function (event) {
+                        if (exitTimeouts[i]) {
+                            window.clearTimeout(exitTimeouts[i]);
+                        }
+                        exitTimeouts[i] = setTimeout(function () {
+                            if (exitTimeouts[i]) { //TODO there may be problems with repeated hide/show as user moves mouse around
+                                $target = $(event.currentTarget);
+                                if ($target.data("isDefault") == 1) {
+                                    return;
+                                }
+                                $target.removeClass(menuItemClass);
+                                $target.parent().find('li[data-is-default=1]').addClass(menuItemClass);
+                            }
+                        }, 1500);
+                    });
+                }
+            }
+            isExitSet = true;
+            $(element).closest(".middle-row__menu-item").addClass(menuItemClass);
+        }
+
+        function toggleUserMobileInfo() {
+            event.preventDefault();
+            var container = document.getElementById("userMobileInfo");
+            var containerClass = "info-panel__mobile-user-info--toggled";
+            var toggle = document.getElementById("userMobileInfoIcon");
+            var toggleClass = "info-panel__name-icon--toggled";
+            container.classList.contains(containerClass) ? container.classList.remove(containerClass) : container.classList.add(containerClass);
+            toggle.classList.contains(toggleClass) ? toggle.classList.remove(toggleClass) : toggle.classList.add(toggleClass);
+        }
+
+        var accountMenuToggledClass = "my-account-menu--toggled";
+        function toggleMyAccountMenu() {
+            event.preventDefault();
+            var container = document.getElementById("myAccountMenu");
+            var containerClass = accountMenuToggledClass;
+            container.classList.contains(containerClass) ? container.classList.remove(containerClass) : container.classList.add(containerClass);
+        }
+
+        function toggleMenuCaretUser() {
+            event.preventDefault();
+            $target = $(event.target);
+            if ($target.closest(".my-account-menu").css("minWidth") == "0px") { //means desktop version, do not rearrange
+                return;
+            }
+            var container = $target.closest(".my-account-menu__section-container");
+            var containerExpanded = "my-account-menu__section-container-toggled";
+            var caret = $target.closest(".my-account-menu__mobile-caret");
+            var caretExpanded = "my-account-menu__mobile-caret--toggled";
+            container.toggleClass(containerExpanded);
+            caret.toggleClass(caretExpanded);
+        }
+
+
+        function sendClick(type, title) {
+            try {
+                if (window.ga && window.ga.getAll) {
+                    var gaInstances = window.ga.getAll();
+                    foundGAIs = gaInstances;
+                    for (var i = 0; i < foundGAIs.length; i++) {
+                        var g = foundGAIs[i];
+                        g.send("event", {
+                            eventCategory: type + " Click",
+                            eventAction: 'click',
+                            eventLabel: title,
+                            nonInteraction: true,
+                            transport: 'beacon'
+                        });
+                    }
+                }
+            } catch (e) {
+                if (window.console && window.console.log) {
+                    window.console.log("Error sending " + type + " click ", e)
+                }
+            }
+        }
+
+        function sendHeaderClick(title) {
+            sendClick("Header", title);
+        }
+
+        function sendFooterClick(title) {
+            sendClick("Footer", title);
+        }
+
+        function sendMobileAppAdvertDownloadClick() {
+            sendClick("MobileAppAdvert", "Download");
+        }
+
+        return {
+            formatTime:formatTime,
+            displayFromLastLoginTimer:displayFromLastLoginTimer,
+            toggleLogin:toggleLogin,
+            toggleMenu:toggleMenu,
+            toggleMenuCaret:toggleMenuCaret,
+            toggleSubMenu:toggleSubMenu,
+            toggleUserMobileInfo: toggleUserMobileInfo,
+            toggleMyAccountMenu: toggleMyAccountMenu,
+            toggleMenuCaretUser: toggleMenuCaretUser,
+            sendHeaderClick: sendHeaderClick,
+            sendFooterClick: sendFooterClick,
+            sendMobileAppAdvertDownloadClick: sendMobileAppAdvertDownloadClick
+            }
+        })();
+
+    $(function () {
+        $('.jclock').jclock({ format: '%d.%m.%Y %H:%M:%S' });
+        easitSHFManager.displayFromLastLoginTimer();
+    });
+</script>
+
+<script type="text/javascript" data-cookieconsent="ignore">
+                $(function () {
+
+                    window.easit.sharedJsLoadFinished = window.easit.sharedJsLoadFinished || [];
+                    window.easit.sharedJsLoadFinished.push(function () {
+                        var generalManager = new window.easit.sharedJs.GeneralManager({
+                            languageId: 'sk',
+                            themeFolder: 'Synottip',
+                            rppWebUrl: 'https://moj.synottip.sk'
+                        });
+
+                                                    
+                                generalManager.getZendeskWrap().setZIndex(9998);
+                            
+                        generalManager.run();
+                    });
+                });
+</script>
+
+    
+
+
+<script type="text/javascript" data-cookieconsent="ignore">
+
+    (function () {
+        
+        if (window.sessionStorage) {
+            var redTo = window.sessionStorage.getItem('RedTo');
+            if (redTo) {
+                if (redTo.indexOf(document.location.href) >= 0) {
+                    document.location.href = redTo;
+                }
+                window.sessionStorage.removeItem('RedTo');
+            }
+        }
+
+        function updateSEOCanonicalLink(canonicalLink) {
+            var linkSel = $("head>link[rel='canonical']");
+            if (linkSel.length) {
+                if (!canonicalLink) {
+                    linkSel.remove();
+                } else {
+                    linkSel.get(0).href = canonicalLink;
+                }
+            } else {
+                if (canonicalLink){
+                    $("head").append("<link rel='canonical' href=" + canonicalLink + " >");
+                }
+            }
+        }
+
+        function updateSEOAlternateLink(alternateLink) {
+            var linkSel = $("head>link[rel='alternate']");
+            if (linkSel.length) {
+                if (!alternateLink) {
+                    linkSel.remove();
+                } else {
+                    linkSel.get(0).href = alternateLink;
+                }
+            } else {
+                if (alternateLink) {
+                    $("head").append("<link rel='alternate' href=" + alternateLink + " media='only screen and (max-width: 1023px)'>");
+                }
+            }
+        }
+
+        function updateSEO() {
+            var relUrl;
+            var pos = document.location.href.indexOf("//");
+            if (pos > 0) {
+                pos = document.location.href.indexOf("/", pos + 2);
+                if (pos > 0) {
+                    relUrl = document.location.href.substr(pos + 1);
+					var hashPos = relUrl.indexOf("#");
+					if (hashPos === -1) {
+						if (relUrl.length && relUrl[0] !== "/") {
+							relUrl = "/" + relUrl;
+						}
+					} else {
+						relUrl = relUrl.substr(hashPos + 1);
+					}
+                } else {
+                    updateSEOCanonicalLink(null);
+                    updateSEOAlternateLink(null);
+                    return;
+                }
+            } else {
+                updateSEOCanonicalLink(null);
+                updateSEOAlternateLink(null);
+                return;
+            }
+            var desktopBase= "https://sport.synottip.sk";
+            var mobileBase= "https://m.synottip.sk";
+
+            
+            var alternate = null;
+            var canononical = null;
+            if (relUrl.indexOf("/sk") === 0 || relUrl === "/") {
+                canononical = desktopBase + "/";
+                alternate = mobileBase + "/";
+            } else if (relUrl.indexOf("/zapas") === 0
+                || relUrl.indexOf("/tiket") === 0
+                || relUrl.indexOf("/tiketl") === 0) {
+                canononical = desktopBase + relUrl;
+                alternate = mobileBase + relUrl;
+            }
+            updateSEOCanonicalLink(canononical);
+            updateSEOAlternateLink(alternate);
+            
+        }
+
+        initReactLive({
+            
+            errorOnInitUrl: "/error-on-open",
+            apiBaseUrl: 'https://sport.synottip.sk',
+            rootCategoryId: "0",
+            canSendRootCategoryId: false,
+            languageId: 17,
+            canShowLiveInPrematch: true,
+            sid:'',
+            version: 'CZ-I',
+            isInsideMobileApp:false,
+            initTimeoutSec: 25,
+            serverOffsetMin: 60,
+            serverGuid: '57f0f86a-2fb6-49fb-bf25-03d8bf7f8d00',
+            loginUrl: 'https://moj.synottip.sk/ucet/prihlasenie',
+            freeTicketBonusUrl: 'https://moj.synottip.sk/profil/vernost',
+            drawTipName: '0',
+            categoriesTreeRefreshTimeMs: 60000,
+            eventDetailRefreshTimeMs: 60000,
+            topBetsRefreshTimeMs: 60000,
+            eventListRefreshTimeMs: 60000,
+            liveEventListRefreshTimeMs: 2 * 1000,
+            ticketDetailLiveScoreRefreshTimeMs: 10 * 1000,
+            currency: '€',
+            pointCurrency: "b.",
+            connectionTimeoutMs: 60000,
+            soundFilesBaseUrl: "/content/v3/sounds",
+            sBDispatchingWebUrl: 'https://sport.synottip.sk',
+            legacySBUrl: 'https://sport2.synottip.sk',
+            template: { primaryColor: '#e64f00', loaderColor: "#292929", loaderFlashColor: "#898989", customBetActiveSwitchColor: '#ff5800', otbActiveSwitchColor: '#b33e00', otbConfirmSwitchColor: '#F59429' },
+            isChatFeatureAvailable: true,
+            canShowMobileAppAdvert: false,
+            stakeButtons: [1, 5, 10, 25, 50],
+            canShowAliasNumberInTicket:false,
+            canDisableSignalRSSE: true,
+            canShowExtendedTicketDetail:  true,
+            canShowProductsInTicket: true,
+            matchTrackerKey: "8663d777139c4142a793180b76596695",
+            canShowOneTapBet: true,
+            canShortcutMobileLiveDisciplineNames: true,
+            canShowLiveEventDetailGroupTabs: false,
+            canShowTopXBets: false,
+            topXBetsButtonsSetting: { stakeBtnValues: [ 1, 2, 5, 10 ], potentialWinBtnValues: [ 100, 200, 300 ] },
+            recaptchaSiteKey: '',
+            ticketMaxStakeVisibility: 0, 
+            initLoader: { text: 'Nahrávam...', height: "150px" /* also below */ }
+            ,canShowVirtualGamesTickets:true, apiVirtualGamesBaseUrl:'https://services.synottip.sk/api/tickets/virtual',
+            canCustomBetBtnAlignLeft: true,
+            canShowCBTotalActiveGamesInGameGroupTab: true
+        });
+
+        if (window.reactLive.god) { 
+            window.reactLive.god.subscribeForReactPageChanged(updateSEO);
+        }
+        updateSEO();
+
+    })();
+
+</script>
+
+
+    <div id="reactAppContainer">
+        <div id="reactAppRoot">
+            
+            <div class="d-flex justify-content-center flex-column align-items-center app-loader"   style="height:150px"   >
+                <div class="app-loader__info"><span class="fas fa-spinner fa-spin"></span> Nahr&#225;vam...</div>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript" data-cookieconsent="ignore">
+    (function () {
+        if (window.runReactApp) {
+            window.runReactApp();  
+        } else {
+            var timer;
+            function startReactAppWithWait(attempts) {
+                if (!window.runReactApp) {
+                    if (attempts <= 0) {
+                        
+                        return;
+                    }
+                    timer=setTimeout(function () {
+                        startReactAppWithWait(attempts - 1);
+                    }, 30);
+                    return;
+                }
+                window.runReactApp();
+            }
+
+            easit.sbBigScriptLoaded = function () {
+                if (timer) {
+                    clearTimeout(timer);
+                }
+                startReactAppWithWait(0);
+            }
+            startReactAppWithWait(833);
+        }
+
+
+
+
+        })();
+
+    </script>
+
+    
+
+
+
+
+
+<script type="text/javascript" data-cookieconsent="ignore">
+    window.easit = window.easit || {};
+
+    window.easit.googleAnalyticsUtils = (function () {
+        var foundGAIs;
+
+        /**
+         * Sends a pageview to GA.
+         * Expected to be used after GA is loaded.
+        */
+        function sendPageView() {
+            var page = location.pathname + location.search + location.hash;
+            if (!foundGAIs) {
+                if (window.ga && window.ga.getAll) {
+                    foundGAIs = window.ga.getAll();
+                } else {
+                    return;
+                }
+            }
+
+            for (var i = 0; i < foundGAIs.length; i++) {
+                var g = foundGAIs[i];
+                g.set('page', page);
+                g.send('pageview');
+            }
+        }
+
+        /**
+         * Sends a pageview of current page to GA.
+         * Expected to be used at start when GA may not be loaded
+         */
+        function sendCurrentUrl(repeats) {
+            setTimeout(function () {
+                sendPageView();
+                if (!foundGAIs && repeats < 5) {
+                    sendCurrentUrl(repeats + 1)
+                }
+            }, 200);
+        }
+
+        return {
+            sendCurrentUrl: sendCurrentUrl,
+            sendPageView: sendPageView
+        }
+
+    })();
+</script>
+
+
+    <script type="text/javascript" data-cookieconsent="ignore">
+        (function () {
+            if (window.reactLive.god) {
+                window.reactLive.god.subscribeForReactPageChanged(function () { window.easit.googleAnalyticsUtils.sendPageView(); });
+            }
+
+        })();
+    </script>
+
+
+        <div id="footerTotalWrapper"   style="display:none"   >
+            <div class="footer_wrapper" style="margin-top:12px;">
+                
+
+
+
+
+
+
+<footer class="footer footer--2020" data-test-role="footer">
+    <div class="footer__container">
+
+
+<p class="footer__lead-text">
+    Zákaz hrania hazardných hier osobám mladším ako 18 rokov. Hazardné hry predstavujú riziko vysokých finančných strát. Nadmerné hranie prináša so sebou aj možné zdravotné riziká.
+    <br />
+    <a target="_blank" href="https://www.urhh.sk/web/guest/ziadost_spristupnenie_udajov" rel="noopener"  onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Webové sídlo správcu registra vylúčených osôb.</a>
+    <a target="_blank" href="https://olup-prednahora.sk/" rel="noopener" onclick="window.easitSHFManager.sendFooterClick('Webové sídlo špecializovanej inštitúcie ...'); return true;">Webové sídlo špecializovanej inštitúcie pôsobiacej v oblasti prevencie, diagnostiky a liečby látkových a nelátkových závislostí.</a>
+</p>
+            <hr>
+        <div class="footer__menu">
+                <div class="footer__menu-section">
+                    <h5 class="footer__menu-header">SYNOT TIP produkty</h5>
+
+                        <ul class="footer__menu-list " >
+
+                                <li>                                    <a href="https://sport.synottip.sk" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Kurzov&#233; st&#225;vky</a>
+</li>
+                                <li>                                    <a href="https://sport.synottip.sk/live/" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Live</a>
+</li>
+                                <li>                                    <a href="https://poker.synottip.sk" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Online poker</a>
+</li>
+                                <li>                                    <a href="https://virtuals.synottip.sk/" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Virtu&#225;ln&#233; športy</a>
+</li>
+                                <li>                                    <a href="https://casino.synottip.sk" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Casino</a>
+</li>
+                        </ul>
+                </div>
+                <div class="footer__menu-section">
+                    <h5 class="footer__menu-header">SYNOT TIP odkazy</h5>
+
+                        <ul class="footer__menu-list " >
+
+                                <li>                                    <a href="https://affiliate.synottip.sk/" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Affiliate program</a>
+</li>
+                                <li>                                    <a href="https://www.synottip.sk/vernostny-program" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">BENEFIT klub</a>
+</li>
+                                <li>                                    <a href="https://moj.synottip.sk/promoakcie" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Promo akcie</a>
+</li>
+                                <li>                                    <a href="https://www.synottip.sk/ContentManagementData/zodpovedne_hranie.pdf" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Zodpovedn&#233; hranie</a>
+</li>
+                        </ul>
+                        <ul class="footer__menu-list  footer__menu-list--multiple  " >
+
+                                <li>                                    <a href="https://www.synottip.sk/herny-plan" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Hern&#253; pl&#225;n</a>
+</li>
+                                <li>                                    <a href="https://www.synottip.sk/spolupraca" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Spolupr&#225;ca</a>
+</li>
+                                <li>                                    <a href="https://www.synottip.sk/kontakty" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Kontakt</a>
+</li>
+                                <li>                                    <a href="https://www.synottip.sk/ContentManagementData/OchranaOsobnichUdajuSynottipSk.pdf" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Ochrana osobn&#253;ch &#250;dajov</a>
+</li>
+                                <li>                                    <a href="javascript:CookieConsent.renew()" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Nastavenie cookies</a>
+</li>
+                        </ul>
+                </div>
+                <div class="footer__menu-section">
+                    <h5 class="footer__menu-header">Kontakty</h5>
+
+                        <ul class="footer__menu-list " >
+
+                                <li>                                    <a href="tel:0800198198" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">0800 198 198</a>
+</li>
+                                <li>                                    <a href="mailto:synottip@synottip.sk" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">synottip@synottip.sk</a>
+</li>
+                                <li>                                    <a href="https://www.synottip.sk/pobocky" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Naše zberne</a>
+</li>
+                        </ul>
+                </div>
+                <div class="footer__menu-section">
+                    <h5 class="footer__menu-header">Socialne siete</h5>
+
+                        <ul class="footer__menu-list " >
+
+                                <li>                                    <a href="https://www.facebook.com/SYNOTtipsk-106390524244916" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Facebook</a>
+</li>
+                                <li>                                    <a href="https://www.instagram.com/synottip_slovensko/" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Instagram</a>
+</li>
+                                <li>                                    <a href="https://www.youtube.com/channel/UCCc6d5Sf7zipiursKkzuoyg" class="footer__menu-anchor"   rel="noopener" onclick="window.easitSHFManager.sendFooterClick(this.innerText); return true;">Youtube</a>
+</li>
+                        </ul>
+                </div>
+                <div class="footer__menu-section">
+                    <h5 class="footer__menu-header">Adresa podnikania</h5>
+
+                        <ul class="footer__menu-list " >
+
+                                <li>                                    <span class="footer__menu-anchor" >SYNOT TIP, a.s</span>
+</li>
+                                <li>                                    <span class="footer__menu-anchor" >Tov&#225;rensk&#225; štvrť 1467/24</span>
+</li>
+                                <li>                                    <span class="footer__menu-anchor" >059 51 Poprad - Matejovce</span>
+</li>
+                        </ul>
+                </div>
+        </div>
+        <hr>
+        <div class="footer__logo-section">
+            
+
+
+<div class="icons icons-sk footer__icons footer__icons--sk">
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/visa.png" width="47" height="35" alt="Visa" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/mastercard.png" width="46" height="35" alt="MasterCard" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/maestro.png" width="45" height="35" alt="MasterCard" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/sporopay.png" width="80" height="14" alt="SporoPay" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/tatrapay.png" width="99" height="35" alt="Tatrapay" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/unicredit.png" width="50" height="35" alt="Unicredit" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/vub.png" width="59" height="35" alt="Vub" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/csob.png" width="38" height="35" alt="Csob" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/postovabanka.png" width="67" height="26" alt="Postovabanka" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/slovenska-sporitelna.png" width="72" height="35" alt="Slovenskasporitelna" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/raiffeisen.png" width="108" height="35" alt="Raiffeisen" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/prima.png" width="105" height="35" alt="Prima" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/fio.png" width="48" height="35" alt="Fio" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/kb.png" width="81" height="35" alt="Kb" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/mbank.png" width="91" height="35" alt="Mbank" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/paysafecard_gray.png" width="141" height="25" alt="Paysafecard" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+    <a href="https://moj.synottip.sk/profil/vklad" rel="noopener"><img src="/Content/sharedComponents/headerFooter/images/paymenticons/sms.png" width="35" height="35" alt="Sms" onclick="window.easitSHFManager.sendFooterClick(this.getAttribute('alt')); return true;" loading="lazy" /></a>
+</div>
+        </div>
+            <hr>
+            <div>
+                <div class="footer__license-section">
+                    <p>
+                        Licenciu vydal: Úrad pre reguláciu hazardných hier, Križkova 949/9, 811 04 Bratislava, <a href="mailto:podatelna@urhh.sk" rel="noopener">podatelna@urhh.sk</a>, <a href="https://www.urhh.sk" rel="noopener">www.urhh.sk</a>.
+                    </p>
+                    <p>
+                        Číslo individuálnej licencie na Kurzové stávky: 000207/2021; Casino: 000420/2024
+                    </p>
+                    <p>
+                        Druhy hazardných hier prevádzkovaných ako internetová hra: Stávkové hry - kurzové stávky v herni, prevádzkach a internetovej herni, Internetové hry - stolové hry (kartové, ruleta, kocky) v i-kasíne, Internetové hry na výherných prístrojoch v i-kasíne, Internetové hry - okamžité lotérie v i-kasíne, Internetové hry - stolové hry s prvkom Live Dealer.
+                    </p>
+                </div>
+            </div>
+        <hr>
+        <p class="footer__copyright-text">
+            Copyright © 2026 SYNOT TIP, a.s., Všetky pr&#225;va vyhraden&#233;
+        </p>
+    </div>
+</footer>
+
+            </div>
+        </div>
+
+    <script type="text/javascript" data-cookieconsent="ignore">
+        
+        if (easit.submitHelpers) {
+            var forms = $(".content form:not(.no-disable-on-click)");
+            forms.each(function (index, formElement) {
+                easit.submitHelpers.add($(formElement));
+            });
+        }
+    </script>
+
+        <script type="text/javascript" data-cookieconsent="ignore">
+            if (reactLive && reactLive.tools) {
+                reactLive.tools.fixFooter("reactFooterWrapper", true);
+                reactLive.tools.checkResponsiveFooter();
+                window.addEventListener('resize', reactLive.tools.checkResponsiveFooter);
+            }
+        </script>
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+    (function (w, d) {
+        var widgetSrc = 'https://webchat.synottip.sk/synot/wssk/scripts/webchat.js';
+        function r() {
+            if (d.querySelector('script[src="' + widgetSrc + '"]')) { return; }
+            var s = d.createElement('script');
+            s.async = true; s.defer = true; s.type = 'text/javascript'; s.src = widgetSrc;
+            (d.body || d.head).appendChild(s);
+        }
+        r();
+    })(window, document);
+</script>
+
+
+    
+
+<!--Facebook Pixel Code -->
+<script>
+    !function (f, b, e, v, n, t, s) {
+        if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }
+            ;
+        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+        n.queue = []; t = b.createElement(e); t.async = !0;
+        t.src = v; s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '343769676571700');
+    fbq('track', 'PageView');
+</script>
+<noscript>
+    <img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=343769676571700&ev=PageView&noscript=1" />
+</noscript>
+<!-- End Facebook Pixel Code -->
+</body>
+</html>
