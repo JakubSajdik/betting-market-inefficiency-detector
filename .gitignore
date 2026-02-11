@@ -12,3 +12,13 @@ data/odds_copy.db
 data/test_odds.db
 data/*.csv
 
+# Ignore scraped JSONL data
+*.jsonl
+
+# Ignore scraper data folders
+fortuna-sk-scraper/data/
+chance-sk-scraper/data/
+synotip-sk-scraper/data/
+
+# General data folders
+**/data/
